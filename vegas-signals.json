@@ -1,37 +1,27 @@
 {
-  "updated_at": "2026-12-17T18:59:15.989Z",
+  "updated_at": "2026-12-19T18:22:20.982Z",
   "source": "The Odds API consensus",
   "mode": "team lines + available player props",
   "teams": {
-    "LAC": {
-      "implied": 22.75,
-      "spread": -3.5,
-      "total": 42
-    },
-    "SF": {
-      "implied": 25.5,
-      "spread": -2.5,
-      "total": 48.5
-    },
     "PHI": {
-      "implied": 17.63,
-      "spread": 6.25,
-      "total": 41.5
+      "implied": 17.13,
+      "spread": 6.5,
+      "total": 40.75
     },
     "SEA": {
-      "implied": 22.75,
-      "spread": -5,
+      "implied": 23,
+      "spread": -5.5,
       "total": 40.5
     },
     "BUF": {
-      "implied": 25,
-      "spread": -2.5,
+      "implied": 25.25,
+      "spread": -3,
       "total": 47.5
     },
     "CHI": {
-      "implied": 26.75,
+      "implied": 26.5,
       "spread": -4.5,
-      "total": 49
+      "total": 48.5
     },
     "WAS": {
       "implied": 18,
@@ -44,24 +34,24 @@
       "total": 42.5
     },
     "PIT": {
-      "implied": 22.25,
-      "spread": -2,
+      "implied": 22,
+      "spread": -1.5,
       "total": 42.5
     },
     "BAL": {
-      "implied": 22.38,
-      "spread": -2.5,
-      "total": 42.25
+      "implied": 21.75,
+      "spread": -1.5,
+      "total": 42
     },
     "CAR": {
-      "implied": 20.25,
-      "spread": 2,
+      "implied": 20.5,
+      "spread": 1.5,
       "total": 42.5
     },
     "CIN": {
-      "implied": 29.25,
+      "implied": 29.5,
       "spread": -7.5,
-      "total": 51
+      "total": 51.5
     },
     "NYG": {
       "implied": 21.5,
@@ -69,24 +59,24 @@
       "total": 49.5
     },
     "CLE": {
-      "implied": 19.88,
-      "spread": 2.5,
-      "total": 42.25
-    },
-    "GB": {
-      "implied": 22.25,
-      "spread": 4.5,
-      "total": 49
-    },
-    "MIA": {
-      "implied": 19.25,
-      "spread": 3.5,
+      "implied": 20.25,
+      "spread": 1.5,
       "total": 42
     },
+    "GB": {
+      "implied": 22,
+      "spread": 4.5,
+      "total": 48.5
+    },
+    "MIA": {
+      "implied": 19.13,
+      "spread": 3.5,
+      "total": 41.75
+    },
     "HOU": {
-      "implied": 23.88,
-      "spread": -6.25,
-      "total": 41.5
+      "implied": 23.63,
+      "spread": -6.5,
+      "total": 40.75
     },
     "JAX": {
       "implied": 29.38,
@@ -99,9 +89,9 @@
       "total": 49.5
     },
     "IND": {
-      "implied": 21.75,
+      "implied": 22,
       "spread": 7.5,
-      "total": 51
+      "total": 51.5
     },
     "TB": {
       "implied": 23,
@@ -119,13 +109,13 @@
       "total": 44
     },
     "NYJ": {
-      "implied": 21.75,
-      "spread": -2.25,
-      "total": 41.25
+      "implied": 22,
+      "spread": -2.5,
+      "total": 41.5
     },
     "LAR": {
-      "implied": 17.75,
-      "spread": 5,
+      "implied": 17.5,
+      "spread": 5.5,
       "total": 40.5
     },
     "DAL": {
@@ -139,8 +129,8 @@
       "total": 49.5
     },
     "DEN": {
-      "implied": 22.5,
-      "spread": 2.5,
+      "implied": 22.25,
+      "spread": 3,
       "total": 47.5
     },
     "MIN": {
@@ -160,8 +150,18 @@
     },
     "NE": {
       "implied": 19.5,
-      "spread": 2.25,
-      "total": 41.25
+      "spread": 2.5,
+      "total": 41.5
+    },
+    "LAC": {
+      "implied": 22.63,
+      "spread": -3.5,
+      "total": 41.75
+    },
+    "SF": {
+      "implied": 25.5,
+      "spread": -2.5,
+      "total": 48.5
     }
   },
   "players": {
@@ -169,9 +169,9 @@
       "name": "Joe Flacco",
       "position": "QB",
       "team": "CIN",
-      "signal": 2.32,
-      "team_implied": 29.25,
-      "game_total": 51,
+      "signal": 2.4,
+      "team_implied": 29.5,
+      "game_total": 51.5,
       "team_spread": -7.5,
       "props": {
         "combined_yards": null,
@@ -182,10 +182,10 @@
       "name": "Ben Roethlisberger",
       "position": "QB",
       "team": "PIT",
-      "signal": 0.08,
-      "team_implied": 22.25,
+      "signal": 0,
+      "team_implied": 22,
       "game_total": 42.5,
-      "team_spread": -2,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -208,10 +208,10 @@
       "name": "Matthew Stafford",
       "position": "QB",
       "team": "LAR",
-      "signal": -1.36,
-      "team_implied": 17.75,
+      "signal": -1.44,
+      "team_implied": 17.5,
       "game_total": 40.5,
-      "team_spread": 5,
+      "team_spread": 5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -234,9 +234,9 @@
       "name": "Tyrod Taylor",
       "position": "QB",
       "team": "GB",
-      "signal": 0.08,
-      "team_implied": 22.25,
-      "game_total": 49,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 48.5,
       "team_spread": 4.5,
       "props": {
         "combined_yards": null,
@@ -273,23 +273,23 @@
       "name": "Zach Ertz",
       "position": "TE",
       "team": "PHI",
-      "signal": -1.4,
-      "team_implied": 17.63,
-      "game_total": 41.5,
-      "team_spread": 6.25,
+      "signal": -1.92,
+      "team_implied": 17.13,
+      "game_total": 40.75,
+      "team_spread": 6.5,
       "props": {
         "combined_yards": null,
-        "receptions": null
+        "receptions": 1.5
       }
     },
     "1373": {
       "name": "Geno Smith",
       "position": "QB",
       "team": "NYJ",
-      "signal": -0.08,
-      "team_implied": 21.75,
-      "game_total": 41.25,
-      "team_spread": -2.25,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 41.5,
+      "team_spread": -2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -318,7 +318,7 @@
       "team_spread": -2.5,
       "props": {
         "combined_yards": null,
-        "receptions": 3.5
+        "receptions": null
       }
     },
     "1592": {
@@ -338,10 +338,10 @@
       "name": "Nick Williams",
       "position": "WR",
       "team": "DEN",
-      "signal": 0.16,
-      "team_implied": 22.5,
+      "signal": 0.08,
+      "team_implied": 22.25,
       "game_total": 47.5,
-      "team_spread": 2.5,
+      "team_spread": 3,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -364,9 +364,9 @@
       "name": "Jack Doyle",
       "position": "TE",
       "team": "IND",
-      "signal": -0.08,
-      "team_implied": 21.75,
-      "game_total": 51,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 51.5,
       "team_spread": 7.5,
       "props": {
         "combined_yards": null,
@@ -377,9 +377,9 @@
       "name": "Case Keenum",
       "position": "QB",
       "team": "CHI",
-      "signal": 1.52,
-      "team_implied": 26.75,
-      "game_total": 49,
+      "signal": 1.44,
+      "team_implied": 26.5,
+      "game_total": 48.5,
       "team_spread": -4.5,
       "props": {
         "combined_yards": null,
@@ -403,9 +403,9 @@
       "name": "Allen Hurns",
       "position": "WR",
       "team": "MIA",
-      "signal": -0.88,
-      "team_implied": 19.25,
-      "game_total": 42,
+      "signal": -0.92,
+      "team_implied": 19.13,
+      "game_total": 41.75,
       "team_spread": 3.5,
       "props": {
         "combined_yards": null,
@@ -429,10 +429,10 @@
       "name": "Eric Ebron",
       "position": "TE",
       "team": "PIT",
-      "signal": 0.08,
-      "team_implied": 22.25,
+      "signal": 0,
+      "team_implied": 22,
       "game_total": 42.5,
-      "team_spread": -2,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -442,10 +442,10 @@
       "name": "Davante Adams",
       "position": "WR",
       "team": "LAR",
-      "signal": -1.36,
-      "team_implied": 17.75,
+      "signal": -1.44,
+      "team_implied": 17.5,
       "game_total": 40.5,
-      "team_spread": 5,
+      "team_spread": 5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -474,7 +474,7 @@
       "team_spread": -2.5,
       "props": {
         "combined_yards": null,
-        "receptions": 3.5
+        "receptions": null
       }
     },
     "2306": {
@@ -546,10 +546,10 @@
       "name": "Darren Waller",
       "position": "TE",
       "team": "CAR",
-      "signal": -0.56,
-      "team_implied": 20.25,
+      "signal": -0.48,
+      "team_implied": 20.5,
       "game_total": 42.5,
-      "team_spread": 2,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -574,8 +574,8 @@
       "team": "NE",
       "signal": -0.8,
       "team_implied": 19.5,
-      "game_total": 41.25,
-      "team_spread": 2.25,
+      "game_total": 41.5,
+      "team_spread": 2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -598,10 +598,10 @@
       "name": "Myles White",
       "position": "WR",
       "team": "NYJ",
-      "signal": -0.08,
-      "team_implied": 21.75,
-      "game_total": 41.25,
-      "team_spread": -2.25,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 41.5,
+      "team_spread": -2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -611,9 +611,9 @@
       "name": "Laquon Treadwell",
       "position": "WR",
       "team": "IND",
-      "signal": -0.08,
-      "team_implied": 21.75,
-      "game_total": 51,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 51.5,
       "team_spread": 7.5,
       "props": {
         "combined_yards": null,
@@ -650,23 +650,23 @@
       "name": "Derrick Henry",
       "position": "RB",
       "team": "BAL",
-      "signal": 0.32,
-      "team_implied": 22.38,
-      "game_total": 42.25,
-      "team_spread": -2.5,
+      "signal": -0.32,
+      "team_implied": 21.75,
+      "game_total": 42,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
-        "receptions": null
+        "receptions": 1.5
       }
     },
     "3200": {
       "name": "Sterling Shepard",
       "position": "WR",
       "team": "NYJ",
-      "signal": -0.08,
-      "team_implied": 21.75,
-      "game_total": 41.25,
-      "team_spread": -2.25,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 41.5,
+      "team_spread": -2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -691,8 +691,8 @@
       "team": "NE",
       "signal": -0.8,
       "team_implied": 19.5,
-      "game_total": 41.25,
-      "team_spread": 2.25,
+      "game_total": 41.5,
+      "team_spread": 2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -702,9 +702,9 @@
       "name": "Bronson Kaufusi",
       "position": "TE",
       "team": "GB",
-      "signal": 0.08,
-      "team_implied": 22.25,
-      "game_total": 49,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 48.5,
       "team_spread": 4.5,
       "props": {
         "combined_yards": null,
@@ -715,10 +715,10 @@
       "name": "Jacoby Brissett",
       "position": "QB",
       "team": "BAL",
-      "signal": 0.12,
-      "team_implied": 22.38,
-      "game_total": 42.25,
-      "team_spread": -2.5,
+      "signal": -0.08,
+      "team_implied": 21.75,
+      "game_total": 42,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -728,10 +728,10 @@
       "name": "Nick Vannett",
       "position": "TE",
       "team": "BAL",
-      "signal": 0.12,
-      "team_implied": 22.38,
-      "game_total": 42.25,
-      "team_spread": -2.5,
+      "signal": -0.08,
+      "team_implied": 21.75,
+      "game_total": 42,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -741,10 +741,10 @@
       "name": "Chris Moore",
       "position": "WR",
       "team": "BAL",
-      "signal": 0.12,
-      "team_implied": 22.38,
-      "game_total": 42.25,
-      "team_spread": -2.5,
+      "signal": -0.08,
+      "team_implied": 21.75,
+      "game_total": 42,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -754,10 +754,10 @@
       "name": "Tyler Higbee",
       "position": "TE",
       "team": "LAR",
-      "signal": -1.36,
-      "team_implied": 17.75,
+      "signal": -1.44,
+      "team_implied": 17.5,
       "game_total": 40.5,
-      "team_spread": 5,
+      "team_spread": 5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -821,8 +821,8 @@
       "team": "NE",
       "signal": -0.8,
       "team_implied": 19.5,
-      "game_total": 41.25,
-      "team_spread": 2.25,
+      "game_total": 41.5,
+      "team_spread": 2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -832,9 +832,9 @@
       "name": "Kalif Raymond",
       "position": "WR",
       "team": "CHI",
-      "signal": 1.52,
-      "team_implied": 26.75,
-      "game_total": 49,
+      "signal": 1.44,
+      "team_implied": 26.5,
+      "game_total": 48.5,
       "team_spread": -4.5,
       "props": {
         "combined_yards": null,
@@ -845,10 +845,10 @@
       "name": "Joshua Perkins",
       "position": "TE",
       "team": "NYJ",
-      "signal": -0.08,
-      "team_implied": 21.75,
-      "game_total": 41.25,
-      "team_spread": -2.25,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 41.5,
+      "team_spread": -2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -897,10 +897,10 @@
       "name": "Deshaun Watson",
       "position": "QB",
       "team": "CLE",
-      "signal": -0.68,
-      "team_implied": 19.88,
-      "game_total": 42.25,
-      "team_spread": 2.5,
+      "signal": -0.56,
+      "team_implied": 20.25,
+      "game_total": 42,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -910,10 +910,10 @@
       "name": "Joe Mixon",
       "position": "RB",
       "team": "SEA",
-      "signal": 0.64,
-      "team_implied": 22.75,
+      "signal": 0.76,
+      "team_implied": 23,
       "game_total": 40.5,
-      "team_spread": -5,
+      "team_spread": -5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -923,13 +923,13 @@
       "name": "David Njoku",
       "position": "TE",
       "team": "LAC",
-      "signal": 0.06,
-      "team_implied": 22.75,
-      "game_total": 42,
+      "signal": 0.2,
+      "team_implied": 22.63,
+      "game_total": 41.75,
       "team_spread": -3.5,
       "props": {
         "combined_yards": null,
-        "receptions": 2.5
+        "receptions": null
       }
     },
     "4034": {
@@ -942,7 +942,7 @@
       "team_spread": -2.5,
       "props": {
         "combined_yards": null,
-        "receptions": 3.5
+        "receptions": null
       }
     },
     "4035": {
@@ -975,10 +975,10 @@
       "name": "Cooper Kupp",
       "position": "WR",
       "team": "SEA",
-      "signal": -0.12,
-      "team_implied": 22.75,
+      "signal": -0.04,
+      "team_implied": 23,
       "game_total": 40.5,
-      "team_spread": -5,
+      "team_spread": -5.5,
       "props": {
         "combined_yards": null,
         "receptions": 1.5
@@ -1001,9 +1001,9 @@
       "name": "Mo Alie-Cox",
       "position": "TE",
       "team": "IND",
-      "signal": -0.08,
-      "team_implied": 21.75,
-      "game_total": 51,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 51.5,
       "team_spread": 7.5,
       "props": {
         "combined_yards": null,
@@ -1014,10 +1014,10 @@
       "name": "Evan Engram",
       "position": "TE",
       "team": "DEN",
-      "signal": 0.16,
-      "team_implied": 22.5,
+      "signal": 0.08,
+      "team_implied": 22.25,
       "game_total": 47.5,
-      "team_spread": 2.5,
+      "team_spread": 3,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -1053,9 +1053,9 @@
       "name": "Jonnu Smith",
       "position": "TE",
       "team": "GB",
-      "signal": 0.08,
-      "team_implied": 22.25,
-      "game_total": 49,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 48.5,
       "team_spread": 4.5,
       "props": {
         "combined_yards": null,
@@ -1066,9 +1066,9 @@
       "name": "Samaje Perine",
       "position": "RB",
       "team": "CIN",
-      "signal": 2.92,
-      "team_implied": 29.25,
-      "game_total": 51,
+      "signal": 3,
+      "team_implied": 29.5,
+      "game_total": 51.5,
       "team_spread": -7.5,
       "props": {
         "combined_yards": null,
@@ -1081,8 +1081,8 @@
       "team": "NE",
       "signal": -0.8,
       "team_implied": 19.5,
-      "game_total": 41.25,
-      "team_spread": 2.25,
+      "game_total": 41.5,
+      "team_spread": 2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -1105,10 +1105,10 @@
       "name": "Eric Saubert",
       "position": "TE",
       "team": "SEA",
-      "signal": 0.24,
-      "team_implied": 22.75,
+      "signal": 0.32,
+      "team_implied": 23,
       "game_total": 40.5,
-      "team_spread": -5,
+      "team_spread": -5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -1131,13 +1131,13 @@
       "name": "George Kittle",
       "position": "TE",
       "team": "SF",
-      "signal": 1.3,
+      "signal": 1.12,
       "team_implied": 25.5,
       "game_total": 48.5,
       "team_spread": -2.5,
       "props": {
         "combined_yards": null,
-        "receptions": 4.5
+        "receptions": null
       }
     },
     "4219": {
@@ -1170,10 +1170,10 @@
       "name": "David Moore",
       "position": "WR",
       "team": "CAR",
-      "signal": -0.56,
-      "team_implied": 20.25,
+      "signal": -0.48,
+      "team_implied": 20.5,
       "game_total": 42.5,
-      "team_spread": 2,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -1183,10 +1183,10 @@
       "name": "Johnny Mundt",
       "position": "TE",
       "team": "PHI",
-      "signal": -1.4,
-      "team_implied": 17.63,
-      "game_total": 41.5,
-      "team_spread": 6.25,
+      "signal": -1.56,
+      "team_implied": 17.13,
+      "game_total": 40.75,
+      "team_spread": 6.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -1209,10 +1209,10 @@
       "name": "Tim Patrick",
       "position": "WR",
       "team": "NYJ",
-      "signal": -0.08,
-      "team_implied": 21.75,
-      "game_total": 41.25,
-      "team_spread": -2.25,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 41.5,
+      "team_spread": -2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -1222,9 +1222,9 @@
       "name": "Pharaoh Brown",
       "position": "TE",
       "team": "IND",
-      "signal": -0.08,
-      "team_implied": 21.75,
-      "game_total": 51,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 51.5,
       "team_spread": 7.5,
       "props": {
         "combined_yards": null,
@@ -1261,10 +1261,10 @@
       "name": "Nick Mullens",
       "position": "QB",
       "team": "SEA",
-      "signal": 0.24,
-      "team_implied": 22.75,
+      "signal": 0.32,
+      "team_implied": 23,
       "game_total": 40.5,
-      "team_spread": -5,
+      "team_spread": -5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -1274,10 +1274,10 @@
       "name": "Wyatt Houston",
       "position": "TE",
       "team": "CAR",
-      "signal": -0.56,
-      "team_implied": 20.25,
+      "signal": -0.48,
+      "team_implied": 20.5,
       "game_total": 42.5,
-      "team_spread": 2,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -1287,10 +1287,10 @@
       "name": "Robert Tonyan",
       "position": "TE",
       "team": "PIT",
-      "signal": 0.08,
-      "team_implied": 22.25,
+      "signal": 0,
+      "team_implied": 22,
       "game_total": 42.5,
-      "team_spread": -2,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -1300,23 +1300,23 @@
       "name": "Austin Ekeler",
       "position": "RB",
       "team": "WAS",
-      "signal": -1.28,
+      "signal": -1.46,
       "team_implied": 18,
       "game_total": 42.5,
       "team_spread": 6.5,
       "props": {
         "combined_yards": null,
-        "receptions": null
+        "receptions": 2.5
       }
     },
     "4683": {
       "name": "Aaron Bailey",
       "position": "QB",
       "team": "BAL",
-      "signal": 0.12,
-      "team_implied": 22.38,
-      "game_total": 42.25,
-      "team_spread": -2.5,
+      "signal": -0.08,
+      "team_implied": 21.75,
+      "game_total": 42,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -1326,10 +1326,10 @@
       "name": "Barrett Burns",
       "position": "TE",
       "team": "BAL",
-      "signal": 0.12,
-      "team_implied": 22.38,
-      "game_total": 42.25,
-      "team_spread": -2.5,
+      "signal": -0.08,
+      "team_implied": 21.75,
+      "game_total": 42,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -1339,10 +1339,10 @@
       "name": "Saquon Barkley",
       "position": "RB",
       "team": "PHI",
-      "signal": -1.76,
-      "team_implied": 17.63,
-      "game_total": 41.5,
-      "team_spread": 6.25,
+      "signal": -1.92,
+      "team_implied": 17.13,
+      "game_total": 40.75,
+      "team_spread": 6.5,
       "props": {
         "combined_yards": null,
         "receptions": 1.5
@@ -1352,10 +1352,10 @@
       "name": "Lamar Jackson",
       "position": "QB",
       "team": "BAL",
-      "signal": 0.12,
-      "team_implied": 22.38,
-      "game_total": 42.25,
-      "team_spread": -2.5,
+      "signal": -0.08,
+      "team_implied": 21.75,
+      "game_total": 42,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -1404,10 +1404,10 @@
       "name": "Zach Terrell",
       "position": "QB",
       "team": "BAL",
-      "signal": 0.12,
-      "team_implied": 22.38,
-      "game_total": 42.25,
-      "team_spread": -2.5,
+      "signal": -0.08,
+      "team_implied": 21.75,
+      "game_total": 42,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -1417,10 +1417,10 @@
       "name": "Nick Schuessler",
       "position": "QB",
       "team": "PIT",
-      "signal": 0.08,
-      "team_implied": 22.25,
+      "signal": 0,
+      "team_implied": 22,
       "game_total": 42.5,
-      "team_spread": -2,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -1430,9 +1430,9 @@
       "name": "Franko House",
       "position": "TE",
       "team": "CHI",
-      "signal": 1.52,
-      "team_implied": 26.75,
-      "game_total": 49,
+      "signal": 1.44,
+      "team_implied": 26.5,
+      "game_total": 48.5,
       "team_spread": -4.5,
       "props": {
         "combined_yards": null,
@@ -1443,10 +1443,10 @@
       "name": "Skyler Howard",
       "position": "QB",
       "team": "SEA",
-      "signal": 0.24,
-      "team_implied": 22.75,
+      "signal": 0.32,
+      "team_implied": 23,
       "game_total": 40.5,
-      "team_spread": -5,
+      "team_spread": -5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -1456,9 +1456,9 @@
       "name": "Al Riles",
       "position": "WR",
       "team": "IND",
-      "signal": -0.08,
-      "team_implied": 21.75,
-      "game_total": 51,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 51.5,
       "team_spread": 7.5,
       "props": {
         "combined_yards": null,
@@ -1469,10 +1469,10 @@
       "name": "Sam Darnold",
       "position": "QB",
       "team": "SEA",
-      "signal": 0.24,
-      "team_implied": 22.75,
+      "signal": 0.32,
+      "team_implied": 23,
       "game_total": 40.5,
-      "team_spread": -5,
+      "team_spread": -5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -1495,10 +1495,10 @@
       "name": "Mason Rudolph",
       "position": "QB",
       "team": "PIT",
-      "signal": 0.08,
-      "team_implied": 22.25,
+      "signal": 0,
+      "team_implied": 22,
       "game_total": 42.5,
-      "team_spread": -2,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -1521,10 +1521,10 @@
       "name": "DJ Moore",
       "position": "WR",
       "team": "BUF",
-      "signal": 1.14,
-      "team_implied": 25,
+      "signal": 1.22,
+      "team_implied": 25.25,
       "game_total": 47.5,
-      "team_spread": -2.5,
+      "team_spread": -3,
       "props": {
         "combined_yards": null,
         "receptions": 4.5
@@ -1534,10 +1534,10 @@
       "name": "Josh Allen",
       "position": "QB",
       "team": "BUF",
-      "signal": 0.96,
-      "team_implied": 25,
+      "signal": 1.04,
+      "team_implied": 25.25,
       "game_total": 47.5,
-      "team_spread": -2.5,
+      "team_spread": -3,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -1547,9 +1547,9 @@
       "name": "Mike Gesicki",
       "position": "TE",
       "team": "CIN",
-      "signal": 2.32,
-      "team_implied": 29.25,
-      "game_total": 51,
+      "signal": 2.4,
+      "team_implied": 29.5,
+      "game_total": 51.5,
       "team_spread": -7.5,
       "props": {
         "combined_yards": null,
@@ -1573,10 +1573,10 @@
       "name": "Dalton Schultz",
       "position": "TE",
       "team": "HOU",
-      "signal": 0.6,
-      "team_implied": 23.88,
-      "game_total": 41.5,
-      "team_spread": -6.25,
+      "signal": 0.52,
+      "team_implied": 23.63,
+      "game_total": 40.75,
+      "team_spread": -6.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -1599,10 +1599,10 @@
       "name": "Durham Smythe",
       "position": "TE",
       "team": "BAL",
-      "signal": 0.12,
-      "team_implied": 22.38,
-      "game_total": 42.25,
-      "team_spread": -2.5,
+      "signal": -0.08,
+      "team_implied": 21.75,
+      "game_total": 42,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -1612,36 +1612,36 @@
       "name": "Mark Andrews",
       "position": "TE",
       "team": "BAL",
-      "signal": 0.12,
-      "team_implied": 22.38,
-      "game_total": 42.25,
-      "team_spread": -2.5,
+      "signal": -0.26,
+      "team_implied": 21.75,
+      "game_total": 42,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
-        "receptions": null
+        "receptions": 2.5
       }
     },
     "5022": {
       "name": "Dallas Goedert",
       "position": "TE",
       "team": "PHI",
-      "signal": -1.58,
-      "team_implied": 17.63,
-      "game_total": 41.5,
-      "team_spread": 6.25,
+      "signal": -1.56,
+      "team_implied": 17.13,
+      "game_total": 40.75,
+      "team_spread": 6.5,
       "props": {
         "combined_yards": null,
-        "receptions": 2.5
+        "receptions": null
       }
     },
     "5045": {
       "name": "Courtland Sutton",
       "position": "WR",
       "team": "DEN",
-      "signal": 0.16,
-      "team_implied": 22.5,
+      "signal": 0.08,
+      "team_implied": 22.25,
       "game_total": 47.5,
-      "team_spread": 2.5,
+      "team_spread": 3,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -1690,10 +1690,10 @@
       "name": "Kyle Allen",
       "position": "QB",
       "team": "BUF",
-      "signal": 0.96,
-      "team_implied": 25,
+      "signal": 1.04,
+      "team_implied": 25.25,
       "game_total": 47.5,
-      "team_spread": -2.5,
+      "team_spread": -3,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -1716,10 +1716,10 @@
       "name": "Trent Sherfield",
       "position": "WR",
       "team": "BUF",
-      "signal": 0.96,
-      "team_implied": 25,
+      "signal": 1.04,
+      "team_implied": 25.25,
       "game_total": 47.5,
-      "team_spread": -2.5,
+      "team_spread": -3,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -1742,9 +1742,9 @@
       "name": "Duplicate Player",
       "position": "WR",
       "team": "CHI",
-      "signal": 1.52,
-      "team_implied": 26.75,
-      "game_total": 49,
+      "signal": 1.44,
+      "team_implied": 26.5,
+      "game_total": 48.5,
       "team_spread": -4.5,
       "props": {
         "combined_yards": null,
@@ -1781,9 +1781,9 @@
       "name": "Tanner Hudson",
       "position": "TE",
       "team": "CIN",
-      "signal": 2.32,
-      "team_implied": 29.25,
-      "game_total": 51,
+      "signal": 2.4,
+      "team_implied": 29.5,
+      "game_total": 51.5,
       "team_spread": -7.5,
       "props": {
         "combined_yards": null,
@@ -1794,9 +1794,9 @@
       "name": "Shaq Roland",
       "position": "WR",
       "team": "CHI",
-      "signal": 1.52,
-      "team_implied": 26.75,
-      "game_total": 49,
+      "signal": 1.44,
+      "team_implied": 26.5,
+      "game_total": 48.5,
       "team_spread": -4.5,
       "props": {
         "combined_yards": null,
@@ -1846,10 +1846,10 @@
       "name": "Dwayne Haskins",
       "position": "QB",
       "team": "PIT",
-      "signal": 0.08,
-      "team_implied": 22.25,
+      "signal": 0,
+      "team_implied": 22,
       "game_total": 42.5,
-      "team_spread": -2,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -1859,13 +1859,13 @@
       "name": "DK Metcalf",
       "position": "WR",
       "team": "PIT",
-      "signal": 0.08,
-      "team_implied": 22.25,
+      "signal": 0,
+      "team_implied": 22,
       "game_total": 42.5,
-      "team_spread": -2,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
-        "receptions": null
+        "receptions": 3.5
       }
     },
     "5849": {
@@ -1885,9 +1885,9 @@
       "name": "Josh Jacobs",
       "position": "RB",
       "team": "GB",
-      "signal": 0.08,
-      "team_implied": 22.25,
-      "game_total": 49,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 48.5,
       "team_spread": 4.5,
       "props": {
         "combined_yards": null,
@@ -1898,10 +1898,10 @@
       "name": "Drew Lock",
       "position": "QB",
       "team": "SEA",
-      "signal": 0.24,
-      "team_implied": 22.75,
+      "signal": 0.32,
+      "team_implied": 23,
       "game_total": 40.5,
-      "team_spread": -5,
+      "team_spread": -5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -1926,8 +1926,8 @@
       "team": "NE",
       "signal": -0.8,
       "team_implied": 19.5,
-      "game_total": 41.25,
-      "team_spread": 2.25,
+      "game_total": 41.5,
+      "team_spread": 2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -1963,10 +1963,10 @@
       "name": "David Montgomery",
       "position": "RB",
       "team": "HOU",
-      "signal": 1.1,
-      "team_implied": 23.88,
-      "game_total": 41.5,
-      "team_spread": -6.25,
+      "signal": 1.04,
+      "team_implied": 23.63,
+      "game_total": 40.75,
+      "team_spread": -6.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -1976,10 +1976,10 @@
       "name": "Dawson Knox",
       "position": "TE",
       "team": "BUF",
-      "signal": 0.6,
-      "team_implied": 25,
+      "signal": 0.68,
+      "team_implied": 25.25,
       "game_total": 47.5,
-      "team_spread": -2.5,
+      "team_spread": -3,
       "props": {
         "combined_yards": null,
         "receptions": 1.5
@@ -1989,9 +1989,9 @@
       "name": "Mecole Hardman Jr.",
       "position": "WR",
       "team": "IND",
-      "signal": -0.08,
-      "team_implied": 21.75,
-      "game_total": 51,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 51.5,
       "team_spread": 7.5,
       "props": {
         "combined_yards": null,
@@ -2015,10 +2015,10 @@
       "name": "Lil'Jordan Humphrey",
       "position": "WR",
       "team": "DEN",
-      "signal": 0.16,
-      "team_implied": 22.5,
+      "signal": 0.08,
+      "team_implied": 22.25,
       "game_total": 47.5,
-      "team_spread": 2.5,
+      "team_spread": 3,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -2041,9 +2041,9 @@
       "name": "Isaac Nauta",
       "position": "TE",
       "team": "GB",
-      "signal": 0.08,
-      "team_implied": 22.25,
-      "game_total": 49,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 48.5,
       "team_spread": 4.5,
       "props": {
         "combined_yards": null,
@@ -2067,10 +2067,10 @@
       "name": "Greg Dortch",
       "position": "WR",
       "team": "BUF",
-      "signal": 0.96,
-      "team_implied": 25,
+      "signal": 1.04,
+      "team_implied": 25.25,
       "game_total": 47.5,
-      "team_spread": -2.5,
+      "team_spread": -3,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -2093,10 +2093,10 @@
       "name": "Foster Moreau",
       "position": "TE",
       "team": "HOU",
-      "signal": 0.6,
-      "team_implied": 23.88,
-      "game_total": 41.5,
-      "team_spread": -6.25,
+      "signal": 0.52,
+      "team_implied": 23.63,
+      "game_total": 40.75,
+      "team_spread": -6.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -2106,22 +2106,22 @@
       "name": "Justice Hill",
       "position": "RB",
       "team": "BAL",
-      "signal": 0.32,
-      "team_implied": 22.38,
-      "game_total": 42.25,
-      "team_spread": -2.5,
+      "signal": -0.14,
+      "team_implied": 21.75,
+      "game_total": 42,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
-        "receptions": null
+        "receptions": 2.5
       }
     },
     "6001": {
       "name": "Drew Sample",
       "position": "TE",
       "team": "CIN",
-      "signal": 2.32,
-      "team_implied": 29.25,
-      "game_total": 51,
+      "signal": 2.4,
+      "team_implied": 29.5,
+      "game_total": 51.5,
       "team_spread": -7.5,
       "props": {
         "combined_yards": null,
@@ -2145,10 +2145,10 @@
       "name": "Travis Homer",
       "position": "RB",
       "team": "PIT",
-      "signal": 0.24,
-      "team_implied": 22.25,
+      "signal": 0.12,
+      "team_implied": 22,
       "game_total": 42.5,
-      "team_spread": -2,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -2158,10 +2158,10 @@
       "name": "Dax Raymond",
       "position": "TE",
       "team": "PIT",
-      "signal": 0.08,
-      "team_implied": 22.25,
+      "signal": 0,
+      "team_implied": 22,
       "game_total": 42.5,
-      "team_spread": -2,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -2184,10 +2184,10 @@
       "name": "Ty Johnson",
       "position": "RB",
       "team": "BUF",
-      "signal": 0.8,
-      "team_implied": 25,
+      "signal": 0.92,
+      "team_implied": 25.25,
       "game_total": 47.5,
-      "team_spread": -2.5,
+      "team_spread": -3,
       "props": {
         "combined_yards": null,
         "receptions": 1.5
@@ -2197,9 +2197,9 @@
       "name": "Jake Browning",
       "position": "QB",
       "team": "LAC",
-      "signal": 0.24,
-      "team_implied": 22.75,
-      "game_total": 42,
+      "signal": 0.2,
+      "team_implied": 22.63,
+      "game_total": 41.75,
       "team_spread": -3.5,
       "props": {
         "combined_yards": null,
@@ -2223,10 +2223,10 @@
       "name": "Jarrett Stidham",
       "position": "QB",
       "team": "DEN",
-      "signal": 0.16,
-      "team_implied": 22.5,
+      "signal": 0.08,
+      "team_implied": 22.25,
       "game_total": 47.5,
-      "team_spread": 2.5,
+      "team_spread": 3,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -2262,9 +2262,9 @@
       "name": "Jordan Scarlett",
       "position": "RB",
       "team": "MIA",
-      "signal": -0.88,
-      "team_implied": 19.25,
-      "game_total": 42,
+      "signal": -0.92,
+      "team_implied": 19.13,
+      "game_total": 41.75,
       "team_spread": 3.5,
       "props": {
         "combined_yards": null,
@@ -2275,9 +2275,9 @@
       "name": "Kerrith Whyte",
       "position": "RB",
       "team": "GB",
-      "signal": 0.08,
-      "team_implied": 22.25,
-      "game_total": 49,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 48.5,
       "team_spread": 4.5,
       "props": {
         "combined_yards": null,
@@ -2314,9 +2314,9 @@
       "name": "Scotty Miller",
       "position": "WR",
       "team": "CHI",
-      "signal": 1.52,
-      "team_implied": 26.75,
-      "game_total": 49,
+      "signal": 1.44,
+      "team_implied": 26.5,
+      "game_total": 48.5,
       "team_spread": -4.5,
       "props": {
         "combined_yards": null,
@@ -2327,10 +2327,10 @@
       "name": "Andrew Beck",
       "position": "RB",
       "team": "NYJ",
-      "signal": 0.1,
-      "team_implied": 21.75,
-      "game_total": 41.25,
-      "team_spread": -2.25,
+      "signal": 0.2,
+      "team_implied": 22,
+      "game_total": 41.5,
+      "team_spread": -2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -2340,10 +2340,10 @@
       "name": "Alex Bachman",
       "position": "WR",
       "team": "LAR",
-      "signal": -1.36,
-      "team_implied": 17.75,
+      "signal": -1.44,
+      "team_implied": 17.5,
       "game_total": 40.5,
-      "team_spread": 5,
+      "team_spread": 5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -2353,9 +2353,9 @@
       "name": "Ashton Dulin",
       "position": "WR",
       "team": "IND",
-      "signal": -0.08,
-      "team_implied": 21.75,
-      "game_total": 51,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 51.5,
       "team_spread": 7.5,
       "props": {
         "combined_yards": null,
@@ -2366,9 +2366,9 @@
       "name": "Stephen Carlson",
       "position": "TE",
       "team": "CHI",
-      "signal": 1.52,
-      "team_implied": 26.75,
-      "game_total": 49,
+      "signal": 1.44,
+      "team_implied": 26.5,
+      "game_total": 48.5,
       "team_spread": -4.5,
       "props": {
         "combined_yards": null,
@@ -2379,9 +2379,9 @@
       "name": "D.J. Montgomery",
       "position": "WR",
       "team": "IND",
-      "signal": -0.08,
-      "team_implied": 21.75,
-      "game_total": 51,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 51.5,
       "team_spread": 7.5,
       "props": {
         "combined_yards": null,
@@ -2392,9 +2392,9 @@
       "name": "Thomas Ives",
       "position": "WR",
       "team": "CHI",
-      "signal": 1.52,
-      "team_implied": 26.75,
-      "game_total": 49,
+      "signal": 1.44,
+      "team_implied": 26.5,
+      "game_total": 48.5,
       "team_spread": -4.5,
       "props": {
         "combined_yards": null,
@@ -2405,9 +2405,9 @@
       "name": "DeAndre Thompkins",
       "position": "WR",
       "team": "GB",
-      "signal": 0.08,
-      "team_implied": 22.25,
-      "game_total": 49,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 48.5,
       "team_spread": 4.5,
       "props": {
         "combined_yards": null,
@@ -2470,9 +2470,9 @@
       "name": "Joe Burrow",
       "position": "QB",
       "team": "CIN",
-      "signal": 2.32,
-      "team_implied": 29.25,
-      "game_total": 51,
+      "signal": 2.4,
+      "team_implied": 29.5,
+      "game_total": 51.5,
       "team_spread": -7.5,
       "props": {
         "combined_yards": null,
@@ -2483,10 +2483,10 @@
       "name": "Jerry Jeudy",
       "position": "WR",
       "team": "CLE",
-      "signal": -0.68,
-      "team_implied": 19.88,
-      "game_total": 42.25,
-      "team_spread": 2.5,
+      "signal": -0.56,
+      "team_implied": 20.25,
+      "game_total": 42,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -2509,9 +2509,9 @@
       "name": "D'Andre Swift",
       "position": "RB",
       "team": "CHI",
-      "signal": 1.7,
-      "team_implied": 26.75,
-      "game_total": 49,
+      "signal": 1.62,
+      "team_implied": 26.5,
+      "game_total": 48.5,
       "team_spread": -4.5,
       "props": {
         "combined_yards": null,
@@ -2535,9 +2535,9 @@
       "name": "Justin Herbert",
       "position": "QB",
       "team": "LAC",
-      "signal": 0.24,
-      "team_implied": 22.75,
-      "game_total": 42,
+      "signal": 0.2,
+      "team_implied": 22.63,
+      "game_total": 41.75,
       "team_spread": -3.5,
       "props": {
         "combined_yards": null,
@@ -2548,9 +2548,9 @@
       "name": "Jalen Reagor",
       "position": "WR",
       "team": "MIA",
-      "signal": -0.88,
-      "team_implied": 19.25,
-      "game_total": 42,
+      "signal": -0.92,
+      "team_implied": 19.13,
+      "game_total": 41.75,
       "team_spread": 3.5,
       "props": {
         "combined_yards": null,
@@ -2561,9 +2561,9 @@
       "name": "Tee Higgins",
       "position": "WR",
       "team": "CIN",
-      "signal": 2.32,
-      "team_implied": 29.25,
-      "game_total": 51,
+      "signal": 2.4,
+      "team_implied": 29.5,
+      "game_total": 51.5,
       "team_spread": -7.5,
       "props": {
         "combined_yards": null,
@@ -2587,9 +2587,9 @@
       "name": "Jordan Love",
       "position": "QB",
       "team": "GB",
-      "signal": 0.08,
-      "team_implied": 22.25,
-      "game_total": 49,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 48.5,
       "team_spread": 4.5,
       "props": {
         "combined_yards": null,
@@ -2613,9 +2613,9 @@
       "name": "Jonathan Taylor",
       "position": "RB",
       "team": "IND",
-      "signal": -0.08,
-      "team_implied": 21.75,
-      "game_total": 51,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 51.5,
       "team_spread": 7.5,
       "props": {
         "combined_yards": null,
@@ -2626,22 +2626,22 @@
       "name": "Michael Pittman Jr.",
       "position": "WR",
       "team": "PIT",
-      "signal": 0.08,
-      "team_implied": 22.25,
+      "signal": -0.36,
+      "team_implied": 22,
       "game_total": 42.5,
-      "team_spread": -2,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
-        "receptions": null
+        "receptions": 1.5
       }
     },
     "6826": {
       "name": "Cole Kmet",
       "position": "TE",
       "team": "CHI",
-      "signal": 1.52,
-      "team_implied": 26.75,
-      "game_total": 49,
+      "signal": 1.44,
+      "team_implied": 26.5,
+      "game_total": 48.5,
       "team_spread": -4.5,
       "props": {
         "combined_yards": null,
@@ -2652,10 +2652,10 @@
       "name": "A.J. Dillon",
       "position": "RB",
       "team": "PHI",
-      "signal": -1.4,
-      "team_implied": 17.63,
-      "game_total": 41.5,
-      "team_spread": 6.25,
+      "signal": -1.56,
+      "team_implied": 17.13,
+      "game_total": 40.75,
+      "team_spread": 6.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -2665,10 +2665,10 @@
       "name": "Devin Duvernay",
       "position": "WR",
       "team": "BAL",
-      "signal": 0.12,
-      "team_implied": 22.38,
-      "game_total": 42.25,
-      "team_spread": -2.5,
+      "signal": -0.08,
+      "team_implied": 21.75,
+      "game_total": 42,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -2678,9 +2678,9 @@
       "name": "Harrison Bryant",
       "position": "TE",
       "team": "IND",
-      "signal": -0.08,
-      "team_implied": 21.75,
-      "game_total": 51,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 51.5,
       "team_spread": 7.5,
       "props": {
         "combined_yards": null,
@@ -2704,10 +2704,10 @@
       "name": "Colby Parkinson",
       "position": "TE",
       "team": "LAR",
-      "signal": -1.36,
-      "team_implied": 17.75,
+      "signal": -1.44,
+      "team_implied": 17.5,
       "game_total": 40.5,
-      "team_spread": 5,
+      "team_spread": 5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -2717,9 +2717,9 @@
       "name": "KJ Hill",
       "position": "WR",
       "team": "LAC",
-      "signal": 0.24,
-      "team_implied": 22.75,
-      "game_total": 42,
+      "signal": 0.2,
+      "team_implied": 22.63,
+      "game_total": 41.75,
       "team_spread": -3.5,
       "props": {
         "combined_yards": null,
@@ -2730,10 +2730,10 @@
       "name": "Adam Trautman",
       "position": "TE",
       "team": "DEN",
-      "signal": 0.16,
-      "team_implied": 22.5,
+      "signal": 0.08,
+      "team_implied": 22.25,
       "game_total": 47.5,
-      "team_spread": 2.5,
+      "team_spread": 3,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -2743,10 +2743,10 @@
       "name": "Jalen Hurts",
       "position": "QB",
       "team": "PHI",
-      "signal": -1.4,
-      "team_implied": 17.63,
-      "game_total": 41.5,
-      "team_spread": 6.25,
+      "signal": -1.56,
+      "team_implied": 17.13,
+      "game_total": 40.75,
+      "team_spread": 6.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -2756,9 +2756,9 @@
       "name": "Salvon Ahmed",
       "position": "RB",
       "team": "CHI",
-      "signal": 1.88,
-      "team_implied": 26.75,
-      "game_total": 49,
+      "signal": 1.8,
+      "team_implied": 26.5,
+      "game_total": 48.5,
       "team_spread": -4.5,
       "props": {
         "combined_yards": null,
@@ -2769,10 +2769,10 @@
       "name": "Isaiah Hodgins",
       "position": "WR",
       "team": "PIT",
-      "signal": 0.08,
-      "team_implied": 22.25,
+      "signal": 0,
+      "team_implied": 22,
       "game_total": 42.5,
-      "team_spread": -2,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -2782,9 +2782,9 @@
       "name": "Quez Watkins",
       "position": "WR",
       "team": "IND",
-      "signal": -0.08,
-      "team_implied": 21.75,
-      "game_total": 51,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 51.5,
       "team_spread": 7.5,
       "props": {
         "combined_yards": null,
@@ -2821,9 +2821,9 @@
       "name": "Sean McKeon",
       "position": "TE",
       "team": "IND",
-      "signal": -0.08,
-      "team_implied": 21.75,
-      "game_total": 51,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 51.5,
       "team_spread": 7.5,
       "props": {
         "combined_yards": null,
@@ -2860,13 +2860,13 @@
       "name": "Rico Dowdle",
       "position": "RB",
       "team": "PIT",
-      "signal": 0.24,
-      "team_implied": 22.25,
+      "signal": -0.24,
+      "team_implied": 22,
       "game_total": 42.5,
-      "team_spread": -2,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
-        "receptions": null
+        "receptions": 1.5
       }
     },
     "7039": {
@@ -2886,10 +2886,10 @@
       "name": "Benny LeMay",
       "position": "RB",
       "team": "CLE",
-      "signal": -0.68,
-      "team_implied": 19.88,
-      "game_total": 42.25,
-      "team_spread": 2.5,
+      "signal": -0.56,
+      "team_implied": 20.25,
+      "game_total": 42,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -2938,10 +2938,10 @@
       "name": "Tyler Huntley",
       "position": "QB",
       "team": "BAL",
-      "signal": 0.12,
-      "team_implied": 22.38,
-      "game_total": 42.25,
-      "team_spread": -2.5,
+      "signal": -0.08,
+      "team_implied": 21.75,
+      "game_total": 42,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -2964,10 +2964,10 @@
       "name": "Adrian Killins",
       "position": "RB",
       "team": "DEN",
-      "signal": 0.16,
-      "team_implied": 22.5,
+      "signal": 0.08,
+      "team_implied": 22.25,
       "game_total": 47.5,
-      "team_spread": 2.5,
+      "team_spread": 3,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -3005,8 +3005,8 @@
       "team": "NE",
       "signal": -0.8,
       "team_implied": 19.5,
-      "game_total": 41.25,
-      "team_spread": 2.25,
+      "game_total": 41.5,
+      "team_spread": 2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -3016,9 +3016,9 @@
       "name": "Jalen Morton",
       "position": "QB",
       "team": "IND",
-      "signal": -0.08,
-      "team_implied": 21.75,
-      "game_total": 51,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 51.5,
       "team_spread": 7.5,
       "props": {
         "combined_yards": null,
@@ -3029,9 +3029,9 @@
       "name": "Nick Westbrook-Ikhine",
       "position": "WR",
       "team": "IND",
-      "signal": -0.08,
-      "team_implied": 21.75,
-      "game_total": 51,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 51.5,
       "team_spread": 7.5,
       "props": {
         "combined_yards": null,
@@ -3068,23 +3068,23 @@
       "name": "DeVonta Smith",
       "position": "WR",
       "team": "PHI",
-      "signal": -1.22,
-      "team_implied": 17.63,
-      "game_total": 41.5,
-      "team_spread": 6.25,
+      "signal": -1.2,
+      "team_implied": 17.13,
+      "game_total": 40.75,
+      "team_spread": 6.5,
       "props": {
         "combined_yards": null,
-        "receptions": 4.5
+        "receptions": 5.5
       }
     },
     "7526": {
       "name": "Jaylen Waddle",
       "position": "WR",
       "team": "DEN",
-      "signal": 0.16,
-      "team_implied": 22.5,
+      "signal": 0.08,
+      "team_implied": 22.25,
       "game_total": 47.5,
-      "team_spread": 2.5,
+      "team_spread": 3,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -3107,10 +3107,10 @@
       "name": "Feleipe Franks",
       "position": "TE",
       "team": "CAR",
-      "signal": -0.56,
-      "team_implied": 20.25,
+      "signal": -0.48,
+      "team_implied": 20.5,
       "game_total": 42.5,
-      "team_spread": 2,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -3198,10 +3198,10 @@
       "name": "Tutu Atwell",
       "position": "WR",
       "team": "LAR",
-      "signal": -1.36,
-      "team_implied": 17.75,
+      "signal": -1.44,
+      "team_implied": 17.5,
       "game_total": 40.5,
-      "team_spread": 5,
+      "team_spread": 5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -3211,9 +3211,9 @@
       "name": "Ja'Marr Chase",
       "position": "WR",
       "team": "CIN",
-      "signal": 2.32,
-      "team_implied": 29.25,
-      "game_total": 51,
+      "signal": 2.4,
+      "team_implied": 29.5,
+      "game_total": 51.5,
       "team_spread": -7.5,
       "props": {
         "combined_yards": null,
@@ -3237,10 +3237,10 @@
       "name": "Brevin Jordan",
       "position": "TE",
       "team": "HOU",
-      "signal": 0.6,
-      "team_implied": 23.88,
-      "game_total": 41.5,
-      "team_spread": -6.25,
+      "signal": 0.52,
+      "team_implied": 23.63,
+      "game_total": 40.75,
+      "team_spread": -6.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -3250,10 +3250,10 @@
       "name": "Nico Collins",
       "position": "WR",
       "team": "HOU",
-      "signal": 0.6,
-      "team_implied": 23.88,
-      "game_total": 41.5,
-      "team_spread": -6.25,
+      "signal": 0.52,
+      "team_implied": 23.63,
+      "game_total": 40.75,
+      "team_spread": -6.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -3263,23 +3263,23 @@
       "name": "Rashod Bateman",
       "position": "WR",
       "team": "BAL",
-      "signal": 0.12,
-      "team_implied": 22.38,
-      "game_total": 42.25,
-      "team_spread": -2.5,
+      "signal": -0.44,
+      "team_implied": 21.75,
+      "game_total": 42,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
-        "receptions": null
+        "receptions": 1.5
       }
     },
     "7583": {
       "name": "Sam Ehlinger",
       "position": "QB",
       "team": "DEN",
-      "signal": 0.16,
-      "team_implied": 22.5,
+      "signal": 0.08,
+      "team_implied": 22.25,
       "game_total": 47.5,
-      "team_spread": 2.5,
+      "team_spread": 3,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -3289,10 +3289,10 @@
       "name": "Davis Mills",
       "position": "QB",
       "team": "HOU",
-      "signal": 0.6,
-      "team_implied": 23.88,
-      "game_total": 41.5,
-      "team_spread": -6.25,
+      "signal": 0.52,
+      "team_implied": 23.63,
+      "game_total": 40.75,
+      "team_spread": -6.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -3354,10 +3354,10 @@
       "name": "Chuba Hubbard",
       "position": "RB",
       "team": "CAR",
-      "signal": -0.56,
-      "team_implied": 20.25,
+      "signal": -0.48,
+      "team_implied": 20.5,
       "game_total": 42.5,
-      "team_spread": 2,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -3367,10 +3367,10 @@
       "name": "Tylan Wallace",
       "position": "WR",
       "team": "CLE",
-      "signal": -0.68,
-      "team_implied": 19.88,
-      "game_total": 42.25,
-      "team_spread": 2.5,
+      "signal": -0.56,
+      "team_implied": 20.25,
+      "game_total": 42,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -3380,26 +3380,26 @@
       "name": "Elijah Moore",
       "position": "WR",
       "team": "PHI",
-      "signal": -1.4,
-      "team_implied": 17.63,
-      "game_total": 41.5,
-      "team_spread": 6.25,
+      "signal": -1.92,
+      "team_implied": 17.13,
+      "game_total": 40.75,
+      "team_spread": 6.5,
       "props": {
         "combined_yards": null,
-        "receptions": null
+        "receptions": 1.5
       }
     },
     "7600": {
       "name": "Pat Freiermuth",
       "position": "TE",
       "team": "PIT",
-      "signal": 0.08,
-      "team_implied": 22.25,
+      "signal": -0.18,
+      "team_implied": 22,
       "game_total": 42.5,
-      "team_spread": -2,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
-        "receptions": null
+        "receptions": 2.5
       }
     },
     "7602": {
@@ -3458,9 +3458,9 @@
       "name": "Trey Lance",
       "position": "QB",
       "team": "LAC",
-      "signal": 0.24,
-      "team_implied": 22.75,
-      "game_total": 42,
+      "signal": 0.2,
+      "team_implied": 22.63,
+      "game_total": 41.75,
       "team_spread": -3.5,
       "props": {
         "combined_yards": null,
@@ -3473,8 +3473,8 @@
       "team": "NE",
       "signal": -0.8,
       "team_implied": 19.5,
-      "game_total": 41.25,
-      "team_spread": 2.25,
+      "game_total": 41.5,
+      "team_spread": 2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -3497,10 +3497,10 @@
       "name": "Micah Simon",
       "position": "WR",
       "team": "CAR",
-      "signal": -0.56,
-      "team_implied": 20.25,
+      "signal": -0.48,
+      "team_implied": 20.5,
       "game_total": 42.5,
-      "team_spread": 2,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -3510,10 +3510,10 @@
       "name": "Joshua Palmer",
       "position": "WR",
       "team": "BUF",
-      "signal": 0.96,
-      "team_implied": 25,
+      "signal": 1.04,
+      "team_implied": 25.25,
       "game_total": 47.5,
-      "team_spread": -2.5,
+      "team_spread": -3,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -3523,10 +3523,10 @@
       "name": "Tommy Tremble",
       "position": "TE",
       "team": "CAR",
-      "signal": -0.56,
-      "team_implied": 20.25,
+      "signal": -0.48,
+      "team_implied": 20.5,
       "game_total": 42.5,
-      "team_spread": 2,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -3549,10 +3549,10 @@
       "name": "Kene Nwangwu",
       "position": "RB",
       "team": "NYJ",
-      "signal": 0.1,
-      "team_implied": 21.75,
-      "game_total": 41.25,
-      "team_spread": -2.25,
+      "signal": 0.2,
+      "team_implied": 22,
+      "game_total": 41.5,
+      "team_spread": -2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -3575,10 +3575,10 @@
       "name": "Ben Skowronek",
       "position": "WR",
       "team": "PIT",
-      "signal": 0.08,
-      "team_implied": 22.25,
+      "signal": 0,
+      "team_implied": 22,
       "game_total": 42.5,
-      "team_spread": -2,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -3627,10 +3627,10 @@
       "name": "Brandon Smith",
       "position": "WR",
       "team": "PIT",
-      "signal": 0.08,
-      "team_implied": 22.25,
+      "signal": 0,
+      "team_implied": 22,
       "game_total": 42.5,
-      "team_spread": -2,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -3653,10 +3653,10 @@
       "name": "Jack Stoll",
       "position": "TE",
       "team": "LAR",
-      "signal": -1.36,
-      "team_implied": 17.75,
+      "signal": -1.44,
+      "team_implied": 17.5,
       "game_total": 40.5,
-      "team_spread": 5,
+      "team_spread": 5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -3666,9 +3666,9 @@
       "name": "Shane Buechele",
       "position": "QB",
       "team": "IND",
-      "signal": -0.08,
-      "team_implied": 21.75,
-      "game_total": 51,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 51.5,
       "team_spread": 7.5,
       "props": {
         "combined_yards": null,
@@ -3692,10 +3692,10 @@
       "name": "Michael Bandy",
       "position": "WR",
       "team": "DEN",
-      "signal": 0.16,
-      "team_implied": 22.5,
+      "signal": 0.08,
+      "team_implied": 22.25,
       "game_total": 47.5,
-      "team_spread": 2.5,
+      "team_spread": 3,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -3705,9 +3705,9 @@
       "name": "Kalif Jackson",
       "position": "TE",
       "team": "MIA",
-      "signal": -0.88,
-      "team_implied": 19.25,
-      "game_total": 42,
+      "signal": -0.92,
+      "team_implied": 19.13,
+      "game_total": 41.75,
       "team_spread": 3.5,
       "props": {
         "combined_yards": null,
@@ -3718,9 +3718,9 @@
       "name": "Nikola Kalinic",
       "position": "TE",
       "team": "CHI",
-      "signal": 1.52,
-      "team_implied": 26.75,
-      "game_total": 49,
+      "signal": 1.44,
+      "team_implied": 26.5,
+      "game_total": 48.5,
       "team_spread": -4.5,
       "props": {
         "combined_yards": null,
@@ -3770,10 +3770,10 @@
       "name": "Erik Ezukanma",
       "position": "WR",
       "team": "PHI",
-      "signal": -1.4,
-      "team_implied": 17.63,
-      "game_total": 41.5,
-      "team_spread": 6.25,
+      "signal": -1.56,
+      "team_implied": 17.13,
+      "game_total": 40.75,
+      "team_spread": 6.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -3783,10 +3783,10 @@
       "name": "Pierre Strong Jr.",
       "position": "RB",
       "team": "PIT",
-      "signal": 0.24,
-      "team_implied": 22.25,
+      "signal": 0.12,
+      "team_implied": 22,
       "game_total": 42.5,
-      "team_spread": -2,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -3796,9 +3796,9 @@
       "name": "Jalen Tolbert",
       "position": "WR",
       "team": "MIA",
-      "signal": -0.88,
-      "team_implied": 19.25,
-      "game_total": 42,
+      "signal": -0.92,
+      "team_implied": 19.13,
+      "game_total": 41.75,
       "team_spread": 3.5,
       "props": {
         "combined_yards": null,
@@ -3824,8 +3824,8 @@
       "team": "NE",
       "signal": -0.8,
       "team_implied": 19.5,
-      "game_total": 41.25,
-      "team_spread": 2.25,
+      "game_total": 41.5,
+      "team_spread": 2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -3848,10 +3848,10 @@
       "name": "Hassan Haskins",
       "position": "RB",
       "team": "CLE",
-      "signal": -0.68,
-      "team_implied": 19.88,
-      "game_total": 42.25,
-      "team_spread": 2.5,
+      "signal": -0.56,
+      "team_implied": 20.25,
+      "game_total": 42,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -3887,22 +3887,22 @@
       "name": "Charlie Kolar",
       "position": "TE",
       "team": "LAC",
-      "signal": -0.12,
-      "team_implied": 22.75,
-      "game_total": 42,
+      "signal": 0.2,
+      "team_implied": 22.63,
+      "game_total": 41.75,
       "team_spread": -3.5,
       "props": {
         "combined_yards": null,
-        "receptions": 1.5
+        "receptions": null
       }
     },
     "8129": {
       "name": "Dameon Pierce",
       "position": "RB",
       "team": "CHI",
-      "signal": 1.88,
-      "team_implied": 26.75,
-      "game_total": 49,
+      "signal": 1.8,
+      "team_implied": 26.5,
+      "game_total": 48.5,
       "team_spread": -4.5,
       "props": {
         "combined_yards": null,
@@ -3952,10 +3952,10 @@
       "name": "Khalil Shakir",
       "position": "WR",
       "team": "BUF",
-      "signal": 1.14,
-      "team_implied": 25,
+      "signal": 1.22,
+      "team_implied": 25.25,
       "game_total": 47.5,
-      "team_spread": -2.5,
+      "team_spread": -3,
       "props": {
         "combined_yards": null,
         "receptions": 4.5
@@ -4004,10 +4004,10 @@
       "name": "James Cook III",
       "position": "RB",
       "team": "BUF",
-      "signal": 1.16,
-      "team_implied": 25,
+      "signal": 1.28,
+      "team_implied": 25.25,
       "game_total": 47.5,
-      "team_spread": -2.5,
+      "team_spread": -3,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -4030,9 +4030,9 @@
       "name": "Alec Pierce",
       "position": "WR",
       "team": "IND",
-      "signal": -0.08,
-      "team_implied": 21.75,
-      "game_total": 51,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 51.5,
       "team_spread": 7.5,
       "props": {
         "combined_yards": null,
@@ -4069,10 +4069,10 @@
       "name": "Jeremy Ruckert",
       "position": "TE",
       "team": "NYJ",
-      "signal": -0.08,
-      "team_implied": 21.75,
-      "game_total": 41.25,
-      "team_spread": -2.25,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 41.5,
+      "team_spread": -2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -4082,10 +4082,10 @@
       "name": "Garrett Wilson",
       "position": "WR",
       "team": "NYJ",
-      "signal": -0.08,
-      "team_implied": 21.75,
-      "game_total": 41.25,
-      "team_spread": -2.25,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 41.5,
+      "team_spread": -2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -4095,10 +4095,10 @@
       "name": "John Metchie III",
       "position": "WR",
       "team": "CAR",
-      "signal": -0.56,
-      "team_implied": 20.25,
+      "signal": -0.48,
+      "team_implied": 20.5,
       "game_total": 42.5,
-      "team_spread": 2,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -4121,10 +4121,10 @@
       "name": "Kyren Williams",
       "position": "RB",
       "team": "LAR",
-      "signal": -1.36,
-      "team_implied": 17.75,
+      "signal": -1.44,
+      "team_implied": 17.5,
       "game_total": 40.5,
-      "team_spread": 5,
+      "team_spread": 5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -4160,10 +4160,10 @@
       "name": "Breece Hall",
       "position": "RB",
       "team": "NYJ",
-      "signal": 0.1,
-      "team_implied": 21.75,
-      "game_total": 41.25,
-      "team_spread": -2.25,
+      "signal": 0.2,
+      "team_implied": 22,
+      "game_total": 41.5,
+      "team_spread": -2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -4173,10 +4173,10 @@
       "name": "Kenny Pickett",
       "position": "QB",
       "team": "CAR",
-      "signal": -0.56,
-      "team_implied": 20.25,
+      "signal": -0.48,
+      "team_implied": 20.5,
       "game_total": 42.5,
-      "team_spread": 2,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -4186,9 +4186,9 @@
       "name": "Malik Willis",
       "position": "QB",
       "team": "MIA",
-      "signal": -0.88,
-      "team_implied": 19.25,
-      "game_total": 42,
+      "signal": -0.92,
+      "team_implied": 19.13,
+      "game_total": 41.75,
       "team_spread": 3.5,
       "props": {
         "combined_yards": null,
@@ -4212,9 +4212,9 @@
       "name": "Christian Watson",
       "position": "WR",
       "team": "GB",
-      "signal": 0.08,
-      "team_implied": 22.25,
-      "game_total": 49,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 48.5,
       "team_spread": 4.5,
       "props": {
         "combined_yards": null,
@@ -4225,9 +4225,9 @@
       "name": "Skyy Moore",
       "position": "WR",
       "team": "GB",
-      "signal": 0.08,
-      "team_implied": 22.25,
-      "game_total": 49,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 48.5,
       "team_spread": 4.5,
       "props": {
         "combined_yards": null,
@@ -4251,9 +4251,9 @@
       "name": "Greg Dulcich",
       "position": "TE",
       "team": "MIA",
-      "signal": -0.88,
-      "team_implied": 19.25,
-      "game_total": 42,
+      "signal": -0.92,
+      "team_implied": 19.13,
+      "game_total": 41.75,
       "team_spread": 3.5,
       "props": {
         "combined_yards": null,
@@ -4264,10 +4264,10 @@
       "name": "Grant Calcaterra",
       "position": "TE",
       "team": "PHI",
-      "signal": -1.4,
-      "team_implied": 17.63,
-      "game_total": 41.5,
-      "team_spread": 6.25,
+      "signal": -1.56,
+      "team_implied": 17.13,
+      "game_total": 40.75,
+      "team_spread": 6.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -4342,10 +4342,10 @@
       "name": "Ronnie Rivers",
       "position": "RB",
       "team": "LAR",
-      "signal": -1.36,
-      "team_implied": 17.75,
+      "signal": -1.44,
+      "team_implied": 17.5,
       "game_total": 40.5,
-      "team_spread": 5,
+      "team_spread": 5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -4368,9 +4368,9 @@
       "name": "Bo Melton",
       "position": "WR",
       "team": "GB",
-      "signal": 0.08,
-      "team_implied": 22.25,
-      "game_total": 49,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 48.5,
       "team_spread": 4.5,
       "props": {
         "combined_yards": null,
@@ -4394,10 +4394,10 @@
       "name": "Skylar Thompson",
       "position": "QB",
       "team": "BAL",
-      "signal": 0.12,
-      "team_implied": 22.38,
-      "game_total": 42.25,
-      "team_spread": -2.5,
+      "signal": -0.08,
+      "team_implied": 21.75,
+      "game_total": 42,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -4420,10 +4420,10 @@
       "name": "Tyler Badie",
       "position": "RB",
       "team": "DEN",
-      "signal": 0.16,
-      "team_implied": 22.5,
+      "signal": 0.08,
+      "team_implied": 22.25,
       "game_total": 47.5,
-      "team_spread": 2.5,
+      "team_spread": 3,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -4446,9 +4446,9 @@
       "name": "Cole Turner",
       "position": "TE",
       "team": "MIA",
-      "signal": -0.88,
-      "team_implied": 19.25,
-      "game_total": 42,
+      "signal": -0.92,
+      "team_implied": 19.13,
+      "game_total": 41.75,
       "team_spread": 3.5,
       "props": {
         "combined_yards": null,
@@ -4459,10 +4459,10 @@
       "name": "Jelani Woods",
       "position": "TE",
       "team": "NYJ",
-      "signal": -0.08,
-      "team_implied": 21.75,
-      "game_total": 41.25,
-      "team_spread": -2.25,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 41.5,
+      "team_spread": -2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -4485,10 +4485,10 @@
       "name": "Velus Jones Jr.",
       "position": "WR",
       "team": "SEA",
-      "signal": 0.24,
-      "team_implied": 22.75,
+      "signal": 0.32,
+      "team_implied": 23,
       "game_total": 40.5,
-      "team_spread": -5,
+      "team_spread": -5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -4524,13 +4524,13 @@
       "name": "Jaylen Warren",
       "position": "RB",
       "team": "PIT",
-      "signal": 0.24,
-      "team_implied": 22.25,
+      "signal": 0.12,
+      "team_implied": 22,
       "game_total": 42.5,
-      "team_spread": -2,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
-        "receptions": null
+        "receptions": 3.5
       }
     },
     "8230": {
@@ -4550,9 +4550,9 @@
       "name": "Samori Toure",
       "position": "WR",
       "team": "IND",
-      "signal": -0.08,
-      "team_implied": 21.75,
-      "game_total": 51,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 51.5,
       "team_spread": 7.5,
       "props": {
         "combined_yards": null,
@@ -4563,10 +4563,10 @@
       "name": "Lucas Krull",
       "position": "TE",
       "team": "DEN",
-      "signal": 0.16,
-      "team_implied": 22.5,
+      "signal": 0.08,
+      "team_implied": 22.25,
       "game_total": 47.5,
-      "team_spread": 2.5,
+      "team_spread": 3,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -4628,10 +4628,10 @@
       "name": "Britain Covey",
       "position": "WR",
       "team": "PHI",
-      "signal": -1.4,
-      "team_implied": 17.63,
-      "game_total": 41.5,
-      "team_spread": 6.25,
+      "signal": -1.56,
+      "team_implied": 17.13,
+      "game_total": 40.75,
+      "team_spread": 6.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -4641,9 +4641,9 @@
       "name": "Brittain Brown",
       "position": "RB",
       "team": "CHI",
-      "signal": 1.88,
-      "team_implied": 26.75,
-      "game_total": 49,
+      "signal": 1.8,
+      "team_implied": 26.5,
+      "game_total": 48.5,
       "team_spread": -4.5,
       "props": {
         "combined_yards": null,
@@ -4667,9 +4667,9 @@
       "name": "Drew Ogletree",
       "position": "TE",
       "team": "IND",
-      "signal": -0.08,
-      "team_implied": 21.75,
-      "game_total": 51,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 51.5,
       "team_spread": 7.5,
       "props": {
         "combined_yards": null,
@@ -4732,10 +4732,10 @@
       "name": "Rashid Shaheed",
       "position": "WR",
       "team": "SEA",
-      "signal": -0.12,
-      "team_implied": 22.75,
+      "signal": -0.04,
+      "team_implied": 23,
       "game_total": 40.5,
-      "team_spread": -5,
+      "team_spread": -5.5,
       "props": {
         "combined_yards": null,
         "receptions": 1.5
@@ -4758,9 +4758,9 @@
       "name": "Kaden Davis",
       "position": "WR",
       "team": "CHI",
-      "signal": 1.52,
-      "team_implied": 26.75,
-      "game_total": 49,
+      "signal": 1.44,
+      "team_implied": 26.5,
+      "game_total": 48.5,
       "team_spread": -4.5,
       "props": {
         "combined_yards": null,
@@ -4771,10 +4771,10 @@
       "name": "Brandon Johnson",
       "position": "WR",
       "team": "PIT",
-      "signal": 0.08,
-      "team_implied": 22.25,
+      "signal": 0,
+      "team_implied": 22,
       "game_total": 42.5,
-      "team_spread": -2,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -4784,10 +4784,10 @@
       "name": "Zaire Mitchell-Paden",
       "position": "TE",
       "team": "CLE",
-      "signal": -0.68,
-      "team_implied": 19.88,
-      "game_total": 42.25,
-      "team_spread": 2.5,
+      "signal": -0.56,
+      "team_implied": 20.25,
+      "game_total": 42,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -4812,8 +4812,8 @@
       "team": "NE",
       "signal": -0.8,
       "team_implied": 19.5,
-      "game_total": 41.25,
-      "team_spread": 2.25,
+      "game_total": 41.5,
+      "team_spread": 2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -4823,10 +4823,10 @@
       "name": "Irvin Charles",
       "position": "WR",
       "team": "SEA",
-      "signal": 0.24,
-      "team_implied": 22.75,
+      "signal": 0.32,
+      "team_implied": 23,
       "game_total": 40.5,
-      "team_spread": -5,
+      "team_spread": -5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -4888,9 +4888,9 @@
       "name": "Chase Brown",
       "position": "RB",
       "team": "CIN",
-      "signal": 2.92,
-      "team_implied": 29.25,
-      "game_total": 51,
+      "signal": 3,
+      "team_implied": 29.5,
+      "game_total": 51.5,
       "team_spread": -7.5,
       "props": {
         "combined_yards": null,
@@ -4901,10 +4901,10 @@
       "name": "Tank Bigsby",
       "position": "RB",
       "team": "PHI",
-      "signal": -1.4,
-      "team_implied": 17.63,
-      "game_total": 41.5,
-      "team_spread": 6.25,
+      "signal": -1.56,
+      "team_implied": 17.13,
+      "game_total": 40.75,
+      "team_spread": 6.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -4914,9 +4914,9 @@
       "name": "De'Von Achane",
       "position": "RB",
       "team": "MIA",
-      "signal": -0.88,
-      "team_implied": 19.25,
-      "game_total": 42,
+      "signal": -0.92,
+      "team_implied": 19.13,
+      "game_total": 41.75,
       "team_spread": 3.5,
       "props": {
         "combined_yards": null,
@@ -4940,10 +4940,10 @@
       "name": "Bryce Young",
       "position": "QB",
       "team": "CAR",
-      "signal": -0.56,
-      "team_implied": 20.25,
+      "signal": -0.48,
+      "team_implied": 20.5,
       "game_total": 42.5,
-      "team_spread": 2,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -4953,9 +4953,9 @@
       "name": "Anthony Richardson Sr.",
       "position": "QB",
       "team": "IND",
-      "signal": -0.08,
-      "team_implied": 21.75,
-      "game_total": 51,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 51.5,
       "team_spread": 7.5,
       "props": {
         "combined_yards": null,
@@ -4966,10 +4966,10 @@
       "name": "Tanner McKee",
       "position": "QB",
       "team": "PHI",
-      "signal": -1.4,
-      "team_implied": 17.63,
-      "game_total": 41.5,
-      "team_spread": 6.25,
+      "signal": -1.56,
+      "team_implied": 17.13,
+      "game_total": 40.75,
+      "team_spread": 6.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -4979,13 +4979,13 @@
       "name": "Darnell Washington",
       "position": "TE",
       "team": "PIT",
-      "signal": 0.08,
-      "team_implied": 22.25,
+      "signal": -0.36,
+      "team_implied": 22,
       "game_total": 42.5,
-      "team_spread": -2,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
-        "receptions": null
+        "receptions": 1.5
       }
     },
     "9480": {
@@ -5005,9 +5005,9 @@
       "name": "Luke Musgrave",
       "position": "TE",
       "team": "GB",
-      "signal": 0.08,
-      "team_implied": 22.25,
-      "game_total": 49,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 48.5,
       "team_spread": 4.5,
       "props": {
         "combined_yards": null,
@@ -5031,9 +5031,9 @@
       "name": "Tucker Kraft",
       "position": "TE",
       "team": "GB",
-      "signal": 0.08,
-      "team_implied": 22.25,
-      "game_total": 49,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 48.5,
       "team_spread": 4.5,
       "props": {
         "combined_yards": null,
@@ -5044,10 +5044,10 @@
       "name": "Dontayvion Wicks",
       "position": "WR",
       "team": "PHI",
-      "signal": -1.4,
-      "team_implied": 17.63,
-      "game_total": 41.5,
-      "team_spread": 6.25,
+      "signal": -1.56,
+      "team_implied": 17.13,
+      "game_total": 40.75,
+      "team_spread": 6.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -5070,23 +5070,23 @@
       "name": "Jaxon Smith-Njigba",
       "position": "WR",
       "team": "SEA",
-      "signal": 0.78,
-      "team_implied": 22.75,
+      "signal": 1.04,
+      "team_implied": 23,
       "game_total": 40.5,
-      "team_spread": -5,
+      "team_spread": -5.5,
       "props": {
         "combined_yards": null,
-        "receptions": 6.5
+        "receptions": 7.5
       }
     },
     "9490": {
       "name": "Tyler Scott",
       "position": "WR",
       "team": "LAR",
-      "signal": -1.36,
-      "team_implied": 17.75,
+      "signal": -1.44,
+      "team_implied": 17.5,
       "game_total": 40.5,
-      "team_spread": 5,
+      "team_spread": 5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -5096,10 +5096,10 @@
       "name": "Puka Nacua",
       "position": "WR",
       "team": "LAR",
-      "signal": -1.36,
-      "team_implied": 17.75,
+      "signal": -1.44,
+      "team_implied": 17.5,
       "game_total": 40.5,
-      "team_spread": 5,
+      "team_spread": 5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -5109,10 +5109,10 @@
       "name": "Marvin Mims Jr.",
       "position": "WR",
       "team": "DEN",
-      "signal": 0.16,
-      "team_implied": 22.5,
+      "signal": 0.08,
+      "team_implied": 22.25,
       "game_total": 47.5,
-      "team_spread": 2.5,
+      "team_spread": 3,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -5150,8 +5150,8 @@
       "team": "NE",
       "signal": -0.8,
       "team_implied": 19.5,
-      "game_total": 41.25,
-      "team_spread": 2.25,
+      "game_total": 41.5,
+      "team_spread": 2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -5161,10 +5161,10 @@
       "name": "Tank Dell",
       "position": "WR",
       "team": "HOU",
-      "signal": 0.6,
-      "team_implied": 23.88,
-      "game_total": 41.5,
-      "team_spread": -6.25,
+      "signal": 0.52,
+      "team_implied": 23.63,
+      "game_total": 40.75,
+      "team_spread": -6.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -5174,10 +5174,10 @@
       "name": "Kayshon Boutte",
       "position": "WR",
       "team": "HOU",
-      "signal": 0.6,
-      "team_implied": 23.88,
-      "game_total": 41.5,
-      "team_spread": -6.25,
+      "signal": 0.52,
+      "team_implied": 23.63,
+      "game_total": 40.75,
+      "team_spread": -6.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -5226,10 +5226,10 @@
       "name": "Lew Nichols",
       "position": "RB",
       "team": "PIT",
-      "signal": 0.24,
-      "team_implied": 22.25,
+      "signal": 0.12,
+      "team_implied": 22,
       "game_total": 42.5,
-      "team_spread": -2,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -5239,9 +5239,9 @@
       "name": "Keaton Mitchell",
       "position": "RB",
       "team": "LAC",
-      "signal": 0.52,
-      "team_implied": 22.75,
-      "game_total": 42,
+      "signal": 0.48,
+      "team_implied": 22.63,
+      "game_total": 41.75,
       "team_spread": -3.5,
       "props": {
         "combined_yards": null,
@@ -5252,10 +5252,10 @@
       "name": "Zach Charbonnet",
       "position": "RB",
       "team": "SEA",
-      "signal": 0.46,
-      "team_implied": 22.75,
+      "signal": 0.58,
+      "team_implied": 23,
       "game_total": 40.5,
-      "team_spread": -5,
+      "team_spread": -5.5,
       "props": {
         "combined_yards": null,
         "receptions": 2.5
@@ -5265,13 +5265,13 @@
       "name": "Quentin Johnston",
       "position": "WR",
       "team": "LAC",
-      "signal": 0.24,
-      "team_implied": 22.75,
-      "game_total": 42,
+      "signal": 0.2,
+      "team_implied": 22.63,
+      "game_total": 41.75,
       "team_spread": -3.5,
       "props": {
         "combined_yards": null,
-        "receptions": 3.5
+        "receptions": null
       }
     },
     "9756": {
@@ -5304,10 +5304,10 @@
       "name": "C.J. Stroud",
       "position": "QB",
       "team": "HOU",
-      "signal": 0.6,
-      "team_implied": 23.88,
-      "game_total": 41.5,
-      "team_spread": -6.25,
+      "signal": 0.52,
+      "team_implied": 23.63,
+      "game_total": 40.75,
+      "team_spread": -6.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -5317,13 +5317,13 @@
       "name": "Zay Flowers",
       "position": "WR",
       "team": "BAL",
-      "signal": 0.12,
-      "team_implied": 22.38,
-      "game_total": 42.25,
-      "team_spread": -2.5,
+      "signal": 0.28,
+      "team_implied": 21.75,
+      "game_total": 42,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
-        "receptions": null
+        "receptions": 5.5
       }
     },
     "9998": {
@@ -5343,10 +5343,10 @@
       "name": "Will Levis",
       "position": "QB",
       "team": "NYJ",
-      "signal": -0.08,
-      "team_implied": 21.75,
-      "game_total": 41.25,
-      "team_spread": -2.25,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 41.5,
+      "team_spread": -2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -5358,8 +5358,8 @@
       "team": "NE",
       "signal": -0.8,
       "team_implied": 19.5,
-      "game_total": 41.25,
-      "team_spread": 2.25,
+      "game_total": 41.5,
+      "team_spread": 2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -5369,9 +5369,9 @@
       "name": "Josh Whyle",
       "position": "TE",
       "team": "GB",
-      "signal": 0.08,
-      "team_implied": 22.25,
-      "game_total": 49,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 48.5,
       "team_spread": 4.5,
       "props": {
         "combined_yards": null,
@@ -5395,10 +5395,10 @@
       "name": "Davis Allen",
       "position": "TE",
       "team": "LAR",
-      "signal": -1.36,
-      "team_implied": 17.75,
+      "signal": -1.44,
+      "team_implied": 17.5,
       "game_total": 40.5,
-      "team_spread": 5,
+      "team_spread": 5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -5421,10 +5421,10 @@
       "name": "Clayton Tune",
       "position": "QB",
       "team": "BUF",
-      "signal": 0.96,
-      "team_implied": 25,
+      "signal": 1.04,
+      "team_implied": 25.25,
       "game_total": 47.5,
-      "team_spread": -2.5,
+      "team_spread": -3,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -5434,10 +5434,10 @@
       "name": "Xavier Hutchinson",
       "position": "WR",
       "team": "HOU",
-      "signal": 0.6,
-      "team_implied": 23.88,
-      "game_total": 41.5,
-      "team_spread": -6.25,
+      "signal": 0.52,
+      "team_implied": 23.63,
+      "game_total": 40.75,
+      "team_spread": -6.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -5460,9 +5460,9 @@
       "name": "Will Mallory",
       "position": "TE",
       "team": "IND",
-      "signal": -0.08,
-      "team_implied": 21.75,
-      "game_total": 51,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 51.5,
       "team_spread": 7.5,
       "props": {
         "combined_yards": null,
@@ -5486,9 +5486,9 @@
       "name": "Jayden Reed",
       "position": "WR",
       "team": "GB",
-      "signal": 0.08,
-      "team_implied": 22.25,
-      "game_total": 49,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 48.5,
       "team_spread": 4.5,
       "props": {
         "combined_yards": null,
@@ -5499,9 +5499,9 @@
       "name": "Eric Gray",
       "position": "RB",
       "team": "IND",
-      "signal": -0.08,
-      "team_implied": 21.75,
-      "game_total": 51,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 51.5,
       "team_spread": 7.5,
       "props": {
         "combined_yards": null,
@@ -5538,9 +5538,9 @@
       "name": "Andrei Iosivas",
       "position": "WR",
       "team": "CIN",
-      "signal": 2.32,
-      "team_implied": 29.25,
-      "game_total": 51,
+      "signal": 2.4,
+      "team_implied": 29.5,
+      "game_total": 51.5,
       "team_spread": -7.5,
       "props": {
         "combined_yards": null,
@@ -5616,9 +5616,9 @@
       "name": "Derius Davis",
       "position": "WR",
       "team": "LAC",
-      "signal": 0.24,
-      "team_implied": 22.75,
-      "game_total": 42,
+      "signal": 0.2,
+      "team_implied": 22.63,
+      "game_total": 41.75,
       "team_spread": -3.5,
       "props": {
         "combined_yards": null,
@@ -5629,9 +5629,9 @@
       "name": "Roschon Johnson",
       "position": "RB",
       "team": "CHI",
-      "signal": 1.88,
-      "team_implied": 26.75,
-      "game_total": 49,
+      "signal": 1.8,
+      "team_implied": 26.5,
+      "game_total": 48.5,
       "team_spread": -4.5,
       "props": {
         "combined_yards": null,
@@ -5642,10 +5642,10 @@
       "name": "Dalton Kincaid",
       "position": "TE",
       "team": "BUF",
-      "signal": 0.96,
-      "team_implied": 25,
+      "signal": 1.04,
+      "team_implied": 25.25,
       "game_total": 47.5,
-      "team_spread": -2.5,
+      "team_spread": -3,
       "props": {
         "combined_yards": null,
         "receptions": 3.5
@@ -5668,10 +5668,10 @@
       "name": "Stetson Bennett IV",
       "position": "QB",
       "team": "LAR",
-      "signal": -1.36,
-      "team_implied": 17.75,
+      "signal": -1.44,
+      "team_implied": 17.5,
       "game_total": 40.5,
-      "team_spread": 5,
+      "team_spread": 5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -5707,10 +5707,10 @@
       "name": "Jake Bobo",
       "position": "WR",
       "team": "SEA",
-      "signal": 0.24,
-      "team_implied": 22.75,
+      "signal": 0.32,
+      "team_implied": 23,
       "game_total": 40.5,
-      "team_spread": -5,
+      "team_spread": -5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -5733,9 +5733,9 @@
       "name": "Sean Clifford",
       "position": "QB",
       "team": "CIN",
-      "signal": 2.32,
-      "team_implied": 29.25,
-      "game_total": 51,
+      "signal": 2.4,
+      "team_implied": 29.5,
+      "game_total": 51.5,
       "team_spread": -7.5,
       "props": {
         "combined_yards": null,
@@ -5759,9 +5759,9 @@
       "name": "Mitch Tinsley",
       "position": "WR",
       "team": "CIN",
-      "signal": 2.32,
-      "team_implied": 29.25,
-      "game_total": 51,
+      "signal": 2.4,
+      "team_implied": 29.5,
+      "game_total": 51.5,
       "team_spread": -7.5,
       "props": {
         "combined_yards": null,
@@ -5772,10 +5772,10 @@
       "name": "Ben Sims",
       "position": "TE",
       "team": "SEA",
-      "signal": 0.24,
-      "team_implied": 22.75,
+      "signal": 0.32,
+      "team_implied": 23,
       "game_total": 40.5,
-      "team_spread": -5,
+      "team_spread": -5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -5798,10 +5798,10 @@
       "name": "Brycen Tremayne",
       "position": "WR",
       "team": "CAR",
-      "signal": -0.56,
-      "team_implied": 20.25,
+      "signal": -0.48,
+      "team_implied": 20.5,
       "game_total": 42.5,
-      "team_spread": 2,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -5811,10 +5811,10 @@
       "name": "Xavier Smith",
       "position": "WR",
       "team": "LAR",
-      "signal": -1.36,
-      "team_implied": 17.75,
+      "signal": -1.44,
+      "team_implied": 17.5,
       "game_total": 40.5,
-      "team_spread": 5,
+      "team_spread": 5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -5824,9 +5824,9 @@
       "name": "Carlos Washington Jr.",
       "position": "RB",
       "team": "MIA",
-      "signal": -0.88,
-      "team_implied": 19.25,
-      "game_total": 42,
+      "signal": -0.92,
+      "team_implied": 19.13,
+      "game_total": 41.75,
       "team_spread": 3.5,
       "props": {
         "combined_yards": null,
@@ -5837,10 +5837,10 @@
       "name": "Emari Demercado",
       "position": "RB",
       "team": "HOU",
-      "signal": 1.1,
-      "team_implied": 23.88,
-      "game_total": 41.5,
-      "team_spread": -6.25,
+      "signal": 1.04,
+      "team_implied": 23.63,
+      "game_total": 40.75,
+      "team_spread": -6.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -5850,10 +5850,10 @@
       "name": "Blake Whiteheart",
       "position": "TE",
       "team": "CLE",
-      "signal": -0.68,
-      "team_implied": 19.88,
-      "game_total": 42.25,
-      "team_spread": 2.5,
+      "signal": -0.56,
+      "team_implied": 20.25,
+      "game_total": 42,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -5902,9 +5902,9 @@
       "name": "Tyson Bagent",
       "position": "QB",
       "team": "CHI",
-      "signal": 1.52,
-      "team_implied": 26.75,
-      "game_total": 49,
+      "signal": 1.44,
+      "team_implied": 26.5,
+      "game_total": 48.5,
       "team_spread": -4.5,
       "props": {
         "combined_yards": null,
@@ -5928,10 +5928,10 @@
       "name": "Brady Russell",
       "position": "RB",
       "team": "SEA",
-      "signal": 0.64,
-      "team_implied": 22.75,
+      "signal": 0.76,
+      "team_implied": 23,
       "game_total": 40.5,
-      "team_spread": -5,
+      "team_spread": -5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -5943,8 +5943,8 @@
       "team": "NE",
       "signal": -0.8,
       "team_implied": 19.5,
-      "game_total": 41.25,
-      "team_spread": 2.25,
+      "game_total": 41.5,
+      "team_spread": 2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -5954,9 +5954,9 @@
       "name": "Zavier Scott",
       "position": "RB",
       "team": "CHI",
-      "signal": 1.88,
-      "team_implied": 26.75,
-      "game_total": 49,
+      "signal": 1.8,
+      "team_implied": 26.5,
+      "game_total": 48.5,
       "team_spread": -4.5,
       "props": {
         "combined_yards": null,
@@ -6006,10 +6006,10 @@
       "name": "Nikko Remigio",
       "position": "WR",
       "team": "HOU",
-      "signal": 0.6,
-      "team_implied": 23.88,
-      "game_total": 41.5,
-      "team_spread": -6.25,
+      "signal": 0.52,
+      "team_implied": 23.63,
+      "game_total": 40.75,
+      "team_spread": -6.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -6019,9 +6019,9 @@
       "name": "Chris Brooks",
       "position": "RB",
       "team": "GB",
-      "signal": 0.08,
-      "team_implied": 22.25,
-      "game_total": 49,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 48.5,
       "team_spread": 4.5,
       "props": {
         "combined_yards": null,
@@ -6034,8 +6034,8 @@
       "team": "NE",
       "signal": -0.8,
       "team_implied": 19.5,
-      "game_total": 41.25,
-      "team_spread": 2.25,
+      "game_total": 41.5,
+      "team_spread": 2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -6045,10 +6045,10 @@
       "name": "Tyrell Shavers",
       "position": "WR",
       "team": "BUF",
-      "signal": 0.42,
-      "team_implied": 25,
+      "signal": 0.5,
+      "team_implied": 25.25,
       "game_total": 47.5,
-      "team_spread": -2.5,
+      "team_spread": -3,
       "props": {
         "combined_yards": null,
         "receptions": 0.5
@@ -6086,8 +6086,8 @@
       "team": "NE",
       "signal": -0.8,
       "team_implied": 19.5,
-      "game_total": 41.25,
-      "team_spread": 2.25,
+      "game_total": 41.5,
+      "team_spread": 2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -6097,10 +6097,10 @@
       "name": "Nate Adkins",
       "position": "TE",
       "team": "DEN",
-      "signal": 0.16,
-      "team_implied": 22.5,
+      "signal": 0.08,
+      "team_implied": 22.25,
       "game_total": 47.5,
-      "team_spread": 2.5,
+      "team_spread": 3,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -6110,26 +6110,13 @@
       "name": "Emanuel Wilson",
       "position": "RB",
       "team": "SEA",
-      "signal": 0.64,
-      "team_implied": 22.75,
+      "signal": 0.22,
+      "team_implied": 23,
       "game_total": 40.5,
-      "team_spread": -5,
+      "team_spread": -5.5,
       "props": {
         "combined_yards": null,
-        "receptions": null
-      }
-    },
-    "11439": {
-      "name": "Jaleel McLaughlin",
-      "position": "RB",
-      "team": "LAC",
-      "signal": 0.52,
-      "team_implied": 22.75,
-      "game_total": 42,
-      "team_spread": -3.5,
-      "props": {
-        "combined_yards": null,
-        "receptions": null
+        "receptions": 0.5
       }
     },
     "11474": {
@@ -6188,10 +6175,10 @@
       "name": "Joe Milton",
       "position": "QB",
       "team": "PHI",
-      "signal": -1.4,
-      "team_implied": 17.63,
-      "game_total": 41.5,
-      "team_spread": 6.25,
+      "signal": -1.56,
+      "team_implied": 17.13,
+      "game_total": 40.75,
+      "team_spread": 6.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -6227,9 +6214,9 @@
       "name": "Caleb Williams",
       "position": "QB",
       "team": "CHI",
-      "signal": 1.52,
-      "team_implied": 26.75,
-      "game_total": 49,
+      "signal": 1.44,
+      "team_implied": 26.5,
+      "game_total": 48.5,
       "team_spread": -4.5,
       "props": {
         "combined_yards": null,
@@ -6253,10 +6240,10 @@
       "name": "Bo Nix",
       "position": "QB",
       "team": "DEN",
-      "signal": 0.16,
-      "team_implied": 22.5,
+      "signal": 0.08,
+      "team_implied": 22.25,
       "game_total": 47.5,
-      "team_spread": 2.5,
+      "team_spread": 3,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -6268,8 +6255,8 @@
       "team": "NE",
       "signal": -0.8,
       "team_implied": 19.5,
-      "game_total": 41.25,
-      "team_spread": 2.25,
+      "game_total": 41.5,
+      "team_spread": 2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -6305,10 +6292,10 @@
       "name": "Rasheen Ali",
       "position": "RB",
       "team": "BAL",
-      "signal": 0.32,
-      "team_implied": 22.38,
-      "game_total": 42.25,
-      "team_spread": -2.5,
+      "signal": 0.04,
+      "team_implied": 21.75,
+      "game_total": 42,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -6318,10 +6305,10 @@
       "name": "Isaiah Davis",
       "position": "RB",
       "team": "NYJ",
-      "signal": 0.1,
-      "team_implied": 21.75,
-      "game_total": 41.25,
-      "team_spread": -2.25,
+      "signal": 0.2,
+      "team_implied": 22,
+      "game_total": 41.5,
+      "team_spread": -2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -6331,10 +6318,10 @@
       "name": "Frank Gore Jr.",
       "position": "RB",
       "team": "BUF",
-      "signal": 1.16,
-      "team_implied": 25,
+      "signal": 1.28,
+      "team_implied": 25.25,
       "game_total": 47.5,
-      "team_spread": -2.5,
+      "team_spread": -3,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -6357,10 +6344,10 @@
       "name": "Ray Davis",
       "position": "RB",
       "team": "BUF",
-      "signal": 1.16,
-      "team_implied": 25,
+      "signal": 1.28,
+      "team_implied": 25.25,
       "game_total": 47.5,
-      "team_spread": -2.5,
+      "team_spread": -3,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -6370,10 +6357,10 @@
       "name": "Braelon Allen",
       "position": "RB",
       "team": "NYJ",
-      "signal": 0.1,
-      "team_implied": 21.75,
-      "game_total": 41.25,
-      "team_spread": -2.25,
+      "signal": 0.2,
+      "team_implied": 22,
+      "game_total": 41.5,
+      "team_spread": -2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -6383,10 +6370,10 @@
       "name": "Will Shipley",
       "position": "RB",
       "team": "PHI",
-      "signal": -1.4,
-      "team_implied": 17.63,
-      "game_total": 41.5,
-      "team_spread": 6.25,
+      "signal": -1.56,
+      "team_implied": 17.13,
+      "game_total": 40.75,
+      "team_spread": 6.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -6409,9 +6396,9 @@
       "name": "MarShawn Lloyd",
       "position": "RB",
       "team": "GB",
-      "signal": 0.08,
-      "team_implied": 22.25,
-      "game_total": 49,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 48.5,
       "team_spread": 4.5,
       "props": {
         "combined_yards": null,
@@ -6422,10 +6409,10 @@
       "name": "Carson Steele",
       "position": "RB",
       "team": "PHI",
-      "signal": -1.4,
-      "team_implied": 17.63,
-      "game_total": 41.5,
-      "team_spread": 6.25,
+      "signal": -1.56,
+      "team_implied": 17.13,
+      "game_total": 40.75,
+      "team_spread": 6.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -6435,10 +6422,10 @@
       "name": "Jonathon Brooks",
       "position": "RB",
       "team": "CAR",
-      "signal": -0.56,
-      "team_implied": 20.25,
+      "signal": -0.48,
+      "team_implied": 20.5,
       "game_total": 42.5,
-      "team_spread": 2,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -6461,10 +6448,10 @@
       "name": "Blake Corum",
       "position": "RB",
       "team": "LAR",
-      "signal": -1.36,
-      "team_implied": 17.75,
+      "signal": -1.44,
+      "team_implied": 17.5,
       "game_total": 40.5,
-      "team_spread": 5,
+      "team_spread": 5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -6474,10 +6461,10 @@
       "name": "Jawhar Jordan",
       "position": "RB",
       "team": "HOU",
-      "signal": 1.1,
-      "team_implied": 23.88,
-      "game_total": 41.5,
-      "team_spread": -6.25,
+      "signal": 1.04,
+      "team_implied": 23.63,
+      "game_total": 40.75,
+      "team_spread": -6.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -6500,9 +6487,9 @@
       "name": "Erick All Jr.",
       "position": "TE",
       "team": "CIN",
-      "signal": 2.32,
-      "team_implied": 29.25,
-      "game_total": 51,
+      "signal": 2.4,
+      "team_implied": 29.5,
+      "game_total": 51.5,
       "team_spread": -7.5,
       "props": {
         "combined_yards": null,
@@ -6565,10 +6552,10 @@
       "name": "Cade Stover",
       "position": "TE",
       "team": "HOU",
-      "signal": 0.6,
-      "team_implied": 23.88,
-      "game_total": 41.5,
-      "team_spread": -6.25,
+      "signal": 0.52,
+      "team_implied": 23.63,
+      "game_total": 40.75,
+      "team_spread": -6.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -6578,10 +6565,10 @@
       "name": "Ja'Tavion Sanders",
       "position": "TE",
       "team": "CAR",
-      "signal": -0.56,
-      "team_implied": 20.25,
+      "signal": -0.48,
+      "team_implied": 20.5,
       "game_total": 42.5,
-      "team_spread": 2,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -6591,10 +6578,10 @@
       "name": "AJ Barner",
       "position": "TE",
       "team": "SEA",
-      "signal": 0.06,
-      "team_implied": 22.75,
+      "signal": 0.14,
+      "team_implied": 23,
       "game_total": 40.5,
-      "team_spread": -5,
+      "team_spread": -5.5,
       "props": {
         "combined_yards": null,
         "receptions": 2.5
@@ -6617,10 +6604,10 @@
       "name": "Isaiah Williams",
       "position": "WR",
       "team": "NYJ",
-      "signal": -0.08,
-      "team_implied": 21.75,
-      "game_total": 41.25,
-      "team_spread": -2.25,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 41.5,
+      "team_spread": -2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -6630,9 +6617,9 @@
       "name": "Malik Washington",
       "position": "WR",
       "team": "MIA",
-      "signal": -0.88,
-      "team_implied": 19.25,
-      "game_total": 42,
+      "signal": -0.92,
+      "team_implied": 19.13,
+      "game_total": 41.75,
       "team_spread": 3.5,
       "props": {
         "combined_yards": null,
@@ -6656,10 +6643,10 @@
       "name": "Malachi Corley",
       "position": "WR",
       "team": "CLE",
-      "signal": -0.68,
-      "team_implied": 19.88,
-      "game_total": 42.25,
-      "team_spread": 2.5,
+      "signal": -0.56,
+      "team_implied": 20.25,
+      "game_total": 42,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -6682,9 +6669,9 @@
       "name": "Rome Odunze",
       "position": "WR",
       "team": "CHI",
-      "signal": 1.7,
-      "team_implied": 26.75,
-      "game_total": 49,
+      "signal": 1.62,
+      "team_implied": 26.5,
+      "game_total": 48.5,
       "team_spread": -4.5,
       "props": {
         "combined_yards": null,
@@ -6695,10 +6682,10 @@
       "name": "Jordan Whittington",
       "position": "WR",
       "team": "LAR",
-      "signal": -1.36,
-      "team_implied": 17.75,
+      "signal": -1.44,
+      "team_implied": 17.5,
       "game_total": 40.5,
-      "team_spread": 5,
+      "team_spread": 5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -6721,10 +6708,10 @@
       "name": "Adonai Mitchell",
       "position": "WR",
       "team": "NYJ",
-      "signal": -0.08,
-      "team_implied": 21.75,
-      "game_total": 41.25,
-      "team_spread": -2.25,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 41.5,
+      "team_spread": -2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -6734,10 +6721,10 @@
       "name": "Xavier Legette",
       "position": "WR",
       "team": "CAR",
-      "signal": -0.56,
-      "team_implied": 20.25,
+      "signal": -0.48,
+      "team_implied": 20.5,
       "game_total": 42.5,
-      "team_spread": 2,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -6747,10 +6734,10 @@
       "name": "Troy Franklin",
       "position": "WR",
       "team": "DEN",
-      "signal": 0.16,
-      "team_implied": 22.5,
+      "signal": 0.08,
+      "team_implied": 22.25,
       "game_total": 47.5,
-      "team_spread": 2.5,
+      "team_spread": 3,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -6760,10 +6747,10 @@
       "name": "Marvin Harrison Jr.",
       "position": "WR",
       "team": "HOU",
-      "signal": 0.6,
-      "team_implied": 23.88,
-      "game_total": 41.5,
-      "team_spread": -6.25,
+      "signal": 0.52,
+      "team_implied": 23.63,
+      "game_total": 40.75,
+      "team_spread": -6.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -6773,10 +6760,10 @@
       "name": "Devontez Walker",
       "position": "WR",
       "team": "BAL",
-      "signal": 0.12,
-      "team_implied": 22.38,
-      "game_total": 42.25,
-      "team_spread": -2.5,
+      "signal": -0.08,
+      "team_implied": 21.75,
+      "game_total": 42,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -6786,10 +6773,10 @@
       "name": "Roman Wilson",
       "position": "WR",
       "team": "PIT",
-      "signal": 0.08,
-      "team_implied": 22.25,
+      "signal": 0,
+      "team_implied": 22,
       "game_total": 42.5,
-      "team_spread": -2,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -6838,23 +6825,23 @@
       "name": "Ladd McConkey",
       "position": "WR",
       "team": "LAC",
-      "signal": 0.6,
-      "team_implied": 22.75,
-      "game_total": 42,
+      "signal": 0.2,
+      "team_implied": 22.63,
+      "game_total": 41.75,
       "team_spread": -3.5,
       "props": {
         "combined_yards": null,
-        "receptions": 5.5
+        "receptions": null
       }
     },
     "11636": {
       "name": "Johnny Wilson",
       "position": "WR",
       "team": "PHI",
-      "signal": -1.4,
-      "team_implied": 17.63,
-      "game_total": 41.5,
-      "team_spread": 6.25,
+      "signal": -1.56,
+      "team_implied": 17.13,
+      "game_total": 40.75,
+      "team_spread": 6.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -6864,10 +6851,10 @@
       "name": "Keon Coleman",
       "position": "WR",
       "team": "BUF",
-      "signal": 0.6,
-      "team_implied": 25,
+      "signal": 0.68,
+      "team_implied": 25.25,
       "game_total": 47.5,
-      "team_spread": -2.5,
+      "team_spread": -3,
       "props": {
         "combined_yards": null,
         "receptions": 1.5
@@ -6890,9 +6877,9 @@
       "name": "Jaylen Wright",
       "position": "RB",
       "team": "MIA",
-      "signal": -0.88,
-      "team_implied": 19.25,
-      "game_total": 42,
+      "signal": -0.92,
+      "team_implied": 19.13,
+      "game_total": 41.75,
       "team_spread": 3.5,
       "props": {
         "combined_yards": null,
@@ -6903,10 +6890,10 @@
       "name": "Cody Schrader",
       "position": "RB",
       "team": "DEN",
-      "signal": 0.16,
-      "team_implied": 22.5,
+      "signal": 0.08,
+      "team_implied": 22.25,
       "game_total": 47.5,
-      "team_spread": 2.5,
+      "team_spread": 3,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -6916,10 +6903,10 @@
       "name": "Jalen Coker",
       "position": "WR",
       "team": "CAR",
-      "signal": -0.56,
-      "team_implied": 20.25,
+      "signal": -0.48,
+      "team_implied": 20.5,
       "game_total": 42.5,
-      "team_spread": 2,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -6929,9 +6916,9 @@
       "name": "Kimani Vidal",
       "position": "RB",
       "team": "LAC",
-      "signal": 0.52,
-      "team_implied": 22.75,
-      "game_total": 42,
+      "signal": 0.48,
+      "team_implied": 22.63,
+      "game_total": 41.75,
       "team_spread": -3.5,
       "props": {
         "combined_yards": null,
@@ -6955,9 +6942,9 @@
       "name": "Kendall Milton",
       "position": "RB",
       "team": "CIN",
-      "signal": 2.92,
-      "team_implied": 29.25,
-      "game_total": 51,
+      "signal": 3,
+      "team_implied": 29.5,
+      "game_total": 51.5,
       "team_spread": -7.5,
       "props": {
         "combined_yards": null,
@@ -7046,9 +7033,9 @@
       "name": "Anthony Gould",
       "position": "WR",
       "team": "IND",
-      "signal": -0.08,
-      "team_implied": 21.75,
-      "game_total": 51,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 51.5,
       "team_spread": 7.5,
       "props": {
         "combined_yards": null,
@@ -7072,9 +7059,9 @@
       "name": "Tejhaun Palmer",
       "position": "WR",
       "team": "LAC",
-      "signal": 0.24,
-      "team_implied": 22.75,
-      "game_total": 42,
+      "signal": 0.2,
+      "team_implied": 22.63,
+      "game_total": 41.75,
       "team_spread": -3.5,
       "props": {
         "combined_yards": null,
@@ -7085,10 +7072,10 @@
       "name": "Casey Washington",
       "position": "WR",
       "team": "CAR",
-      "signal": -0.56,
-      "team_implied": 20.25,
+      "signal": -0.48,
+      "team_implied": 20.5,
       "game_total": 42.5,
-      "team_spread": 2,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -7163,10 +7150,10 @@
       "name": "Austin Reed",
       "position": "QB",
       "team": "BAL",
-      "signal": 0.12,
-      "team_implied": 22.38,
-      "game_total": 42.25,
-      "team_spread": -2.5,
+      "signal": -0.08,
+      "team_implied": 21.75,
+      "game_total": 42,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -7189,10 +7176,10 @@
       "name": "Bryce Oliver",
       "position": "WR",
       "team": "HOU",
-      "signal": 0.6,
-      "team_implied": 23.88,
-      "game_total": 41.5,
-      "team_spread": -6.25,
+      "signal": 0.52,
+      "team_implied": 23.63,
+      "game_total": 40.75,
+      "team_spread": -6.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -7228,9 +7215,9 @@
       "name": "Ian Wheeler",
       "position": "RB",
       "team": "LAC",
-      "signal": 0.52,
-      "team_implied": 22.75,
-      "game_total": 42,
+      "signal": 0.48,
+      "team_implied": 22.63,
+      "game_total": 41.75,
       "team_spread": -3.5,
       "props": {
         "combined_yards": null,
@@ -7254,10 +7241,10 @@
       "name": "George Holani",
       "position": "RB",
       "team": "SEA",
-      "signal": 0.64,
-      "team_implied": 22.75,
+      "signal": 0.76,
+      "team_implied": 23,
       "game_total": 40.5,
-      "team_spread": -5,
+      "team_spread": -5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -7267,9 +7254,9 @@
       "name": "Cam Grandy",
       "position": "TE",
       "team": "CIN",
-      "signal": 2.32,
-      "team_implied": 29.25,
-      "game_total": 51,
+      "signal": 2.4,
+      "team_implied": 29.5,
+      "game_total": 51.5,
       "team_spread": -7.5,
       "props": {
         "combined_yards": null,
@@ -7293,9 +7280,9 @@
       "name": "Thomas Yassmin",
       "position": "TE",
       "team": "GB",
-      "signal": 0.08,
-      "team_implied": 22.25,
-      "game_total": 49,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 48.5,
       "team_spread": 4.5,
       "props": {
         "combined_yards": null,
@@ -7306,10 +7293,10 @@
       "name": "Messiah Swinson",
       "position": "TE",
       "team": "CAR",
-      "signal": -0.56,
-      "team_implied": 20.25,
+      "signal": -0.48,
+      "team_implied": 20.5,
       "game_total": 42.5,
-      "team_spread": 2,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -7319,10 +7306,10 @@
       "name": "British Brooks",
       "position": "RB",
       "team": "HOU",
-      "signal": 1.1,
-      "team_implied": 23.88,
-      "game_total": 41.5,
-      "team_spread": -6.25,
+      "signal": 1.04,
+      "team_implied": 23.63,
+      "game_total": 40.75,
+      "team_spread": -6.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -7345,9 +7332,9 @@
       "name": "Qadir Ismail",
       "position": "TE",
       "team": "CHI",
-      "signal": 1.52,
-      "team_implied": 26.75,
-      "game_total": 49,
+      "signal": 1.44,
+      "team_implied": 26.5,
+      "game_total": 48.5,
       "team_spread": -4.5,
       "props": {
         "combined_yards": null,
@@ -7397,10 +7384,10 @@
       "name": "Hayden Rucci",
       "position": "TE",
       "team": "PHI",
-      "signal": -1.4,
-      "team_implied": 17.63,
-      "game_total": 41.5,
-      "team_spread": 6.25,
+      "signal": -1.56,
+      "team_implied": 17.13,
+      "game_total": 40.75,
+      "team_spread": 6.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -7412,8 +7399,8 @@
       "team": "NE",
       "signal": -0.8,
       "team_implied": 19.5,
-      "game_total": 41.25,
-      "team_spread": 2.25,
+      "game_total": 41.5,
+      "team_spread": 2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -7475,10 +7462,10 @@
       "name": "Dylan Sampson",
       "position": "RB",
       "team": "CLE",
-      "signal": -0.68,
-      "team_implied": 19.88,
-      "game_total": 42.25,
-      "team_spread": 2.5,
+      "signal": -0.56,
+      "team_implied": 20.25,
+      "game_total": 42,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -7488,9 +7475,9 @@
       "name": "Riley Leonard",
       "position": "QB",
       "team": "IND",
-      "signal": -0.08,
-      "team_implied": 21.75,
-      "game_total": 51,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 51.5,
       "team_spread": 7.5,
       "props": {
         "combined_yards": null,
@@ -7501,9 +7488,9 @@
       "name": "DJ Giddens",
       "position": "RB",
       "team": "IND",
-      "signal": -0.08,
-      "team_implied": 21.75,
-      "game_total": 51,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 51.5,
       "team_spread": 7.5,
       "props": {
         "combined_yards": null,
@@ -7514,10 +7501,10 @@
       "name": "Raheim Sanders",
       "position": "RB",
       "team": "CLE",
-      "signal": -0.68,
-      "team_implied": 19.88,
-      "game_total": 42.25,
-      "team_spread": 2.5,
+      "signal": -0.56,
+      "team_implied": 20.25,
+      "game_total": 42,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -7527,10 +7514,10 @@
       "name": "Mitchell Evans",
       "position": "TE",
       "team": "CAR",
-      "signal": -0.56,
-      "team_implied": 20.25,
+      "signal": -0.48,
+      "team_implied": 20.5,
       "game_total": 42.5,
-      "team_spread": 2,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -7540,10 +7527,10 @@
       "name": "Woody Marks",
       "position": "RB",
       "team": "HOU",
-      "signal": 1.1,
-      "team_implied": 23.88,
-      "game_total": 41.5,
-      "team_spread": -6.25,
+      "signal": 1.04,
+      "team_implied": 23.63,
+      "game_total": 40.75,
+      "team_spread": -6.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -7553,10 +7540,10 @@
       "name": "Ricky White III",
       "position": "WR",
       "team": "SEA",
-      "signal": 0.24,
-      "team_implied": 22.75,
+      "signal": 0.32,
+      "team_implied": 23,
       "game_total": 40.5,
-      "team_spread": -5,
+      "team_spread": -5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -7618,9 +7605,9 @@
       "name": "Savion Williams",
       "position": "WR",
       "team": "GB",
-      "signal": 0.08,
-      "team_implied": 22.25,
-      "game_total": 49,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 48.5,
       "team_spread": 4.5,
       "props": {
         "combined_yards": null,
@@ -7644,10 +7631,10 @@
       "name": "Jayden Higgins",
       "position": "WR",
       "team": "HOU",
-      "signal": 0.6,
-      "team_implied": 23.88,
-      "game_total": 41.5,
-      "team_spread": -6.25,
+      "signal": 0.52,
+      "team_implied": 23.63,
+      "game_total": 40.75,
+      "team_spread": -6.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -7670,10 +7657,10 @@
       "name": "Dillon Gabriel",
       "position": "QB",
       "team": "CLE",
-      "signal": -0.68,
-      "team_implied": 19.88,
-      "game_total": 42.25,
-      "team_spread": 2.5,
+      "signal": -0.56,
+      "team_implied": 20.25,
+      "game_total": 42,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -7683,10 +7670,10 @@
       "name": "Terrance Ferguson",
       "position": "TE",
       "team": "LAR",
-      "signal": -1.36,
-      "team_implied": 17.75,
+      "signal": -1.44,
+      "team_implied": 17.5,
       "game_total": 40.5,
-      "team_spread": 5,
+      "team_spread": 5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -7696,10 +7683,10 @@
       "name": "RJ Harvey",
       "position": "RB",
       "team": "DEN",
-      "signal": 0.16,
-      "team_implied": 22.5,
+      "signal": 0.08,
+      "team_implied": 22.25,
       "game_total": 47.5,
-      "team_spread": 2.5,
+      "team_spread": 3,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -7724,8 +7711,8 @@
       "team": "NE",
       "signal": -0.8,
       "team_implied": 19.5,
-      "game_total": 41.25,
-      "team_spread": 2.25,
+      "game_total": 41.5,
+      "team_spread": 2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -7735,10 +7722,10 @@
       "name": "Pat Bryant",
       "position": "WR",
       "team": "DEN",
-      "signal": 0.16,
-      "team_implied": 22.5,
+      "signal": 0.08,
+      "team_implied": 22.25,
       "game_total": 47.5,
-      "team_spread": 2.5,
+      "team_spread": 3,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -7748,9 +7735,9 @@
       "name": "Oronde Gadsden",
       "position": "TE",
       "team": "LAC",
-      "signal": 0.24,
-      "team_implied": 22.75,
-      "game_total": 42,
+      "signal": 0.2,
+      "team_implied": 22.63,
+      "game_total": 41.75,
       "team_spread": -3.5,
       "props": {
         "combined_yards": null,
@@ -7761,9 +7748,9 @@
       "name": "Kyle McCord",
       "position": "QB",
       "team": "MIA",
-      "signal": -0.88,
-      "team_implied": 19.25,
-      "game_total": 42,
+      "signal": -0.92,
+      "team_implied": 19.13,
+      "game_total": 41.75,
       "team_spread": 3.5,
       "props": {
         "combined_yards": null,
@@ -7774,9 +7761,9 @@
       "name": "Ollie Gordon II",
       "position": "RB",
       "team": "MIA",
-      "signal": -0.88,
-      "team_implied": 19.25,
-      "game_total": 42,
+      "signal": -0.92,
+      "team_implied": 19.13,
+      "game_total": 41.75,
       "team_spread": 3.5,
       "props": {
         "combined_yards": null,
@@ -7800,23 +7787,23 @@
       "name": "Tory Horton",
       "position": "WR",
       "team": "SEA",
-      "signal": 0.24,
-      "team_implied": 22.75,
+      "signal": -0.22,
+      "team_implied": 23,
       "game_total": 40.5,
-      "team_spread": -5,
+      "team_spread": -5.5,
       "props": {
         "combined_yards": null,
-        "receptions": null
+        "receptions": 0.5
       }
     },
     "12498": {
       "name": "Mason Taylor",
       "position": "TE",
       "team": "NYJ",
-      "signal": -0.08,
-      "team_implied": 21.75,
-      "game_total": 41.25,
-      "team_spread": -2.25,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 41.5,
+      "team_spread": -2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -7852,9 +7839,9 @@
       "name": "Matthew Golden",
       "position": "WR",
       "team": "GB",
-      "signal": 0.08,
-      "team_implied": 22.25,
-      "game_total": 49,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 48.5,
       "team_spread": 4.5,
       "props": {
         "combined_yards": null,
@@ -7878,10 +7865,10 @@
       "name": "Isaiah Bond",
       "position": "WR",
       "team": "CLE",
-      "signal": -0.68,
-      "team_implied": 19.88,
-      "game_total": 42.25,
-      "team_spread": 2.5,
+      "signal": -0.56,
+      "team_implied": 20.25,
+      "game_total": 42,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -7891,9 +7878,9 @@
       "name": "Kaleb Johnson",
       "position": "RB",
       "team": "GB",
-      "signal": 0.08,
-      "team_implied": 22.25,
-      "game_total": 49,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 48.5,
       "team_spread": 4.5,
       "props": {
         "combined_yards": null,
@@ -7917,10 +7904,10 @@
       "name": "Harold Fannin Jr.",
       "position": "TE",
       "team": "CLE",
-      "signal": -0.68,
-      "team_implied": 19.88,
-      "game_total": 42.25,
-      "team_spread": 2.5,
+      "signal": -0.56,
+      "team_implied": 20.25,
+      "game_total": 42,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -7930,13 +7917,13 @@
       "name": "Omarion Hampton",
       "position": "RB",
       "team": "LAC",
-      "signal": 0.16,
-      "team_implied": 22.75,
-      "game_total": 42,
+      "signal": 0.48,
+      "team_implied": 22.63,
+      "game_total": 41.75,
       "team_spread": -3.5,
       "props": {
         "combined_yards": null,
-        "receptions": 1.5
+        "receptions": null
       }
     },
     "12508": {
@@ -7956,23 +7943,23 @@
       "name": "Tre' Harris",
       "position": "WR",
       "team": "LAC",
-      "signal": 0.06,
-      "team_implied": 22.75,
-      "game_total": 42,
+      "signal": 0.2,
+      "team_implied": 22.63,
+      "game_total": 41.75,
       "team_spread": -3.5,
       "props": {
         "combined_yards": null,
-        "receptions": 2.5
+        "receptions": null
       }
     },
     "12510": {
       "name": "Jalen Milroe",
       "position": "QB",
       "team": "SEA",
-      "signal": 0.24,
-      "team_implied": 22.75,
+      "signal": 0.32,
+      "team_implied": 23,
       "game_total": 40.5,
-      "team_spread": -5,
+      "team_spread": -5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -7982,10 +7969,10 @@
       "name": "Will Howard",
       "position": "QB",
       "team": "PIT",
-      "signal": 0.08,
-      "team_implied": 22.25,
+      "signal": 0,
+      "team_implied": 22,
       "game_total": 42.5,
-      "team_spread": -2,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -7995,10 +7982,10 @@
       "name": "Quinshon Judkins",
       "position": "RB",
       "team": "CLE",
-      "signal": -0.68,
-      "team_implied": 19.88,
-      "game_total": 42.25,
-      "team_spread": 2.5,
+      "signal": -0.56,
+      "team_implied": 20.25,
+      "game_total": 42,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -8034,9 +8021,9 @@
       "name": "Colston Loveland",
       "position": "TE",
       "team": "CHI",
-      "signal": 1.52,
-      "team_implied": 26.75,
-      "game_total": 49,
+      "signal": 1.44,
+      "team_implied": 26.5,
+      "game_total": 48.5,
       "team_spread": -4.5,
       "props": {
         "combined_yards": null,
@@ -8047,9 +8034,9 @@
       "name": "Tyler Warren",
       "position": "TE",
       "team": "IND",
-      "signal": -0.08,
-      "team_implied": 21.75,
-      "game_total": 51,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 51.5,
       "team_spread": 7.5,
       "props": {
         "combined_yards": null,
@@ -8060,9 +8047,9 @@
       "name": "Luther Burden III",
       "position": "WR",
       "team": "CHI",
-      "signal": 1.7,
-      "team_implied": 26.75,
-      "game_total": 49,
+      "signal": 1.62,
+      "team_implied": 26.5,
+      "game_total": 48.5,
       "team_spread": -4.5,
       "props": {
         "combined_yards": null,
@@ -8086,10 +8073,10 @@
       "name": "Elijah Arroyo",
       "position": "TE",
       "team": "SEA",
-      "signal": 0.24,
-      "team_implied": 22.75,
+      "signal": 0.32,
+      "team_implied": 23,
       "game_total": 40.5,
-      "team_spread": -5,
+      "team_spread": -5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -8112,10 +8099,10 @@
       "name": "Jimmy Horn Jr.",
       "position": "WR",
       "team": "CLE",
-      "signal": -0.68,
-      "team_implied": 19.88,
-      "game_total": 42.25,
-      "team_spread": 2.5,
+      "signal": -0.56,
+      "team_implied": 20.25,
+      "game_total": 42,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -8125,10 +8112,10 @@
       "name": "Shedeur Sanders",
       "position": "QB",
       "team": "CLE",
-      "signal": -0.68,
-      "team_implied": 19.88,
-      "game_total": 42.25,
-      "team_spread": 2.5,
+      "signal": -0.56,
+      "team_implied": 20.25,
+      "game_total": 42,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -8138,10 +8125,10 @@
       "name": "Tetairoa McMillan",
       "position": "WR",
       "team": "CAR",
-      "signal": -0.56,
-      "team_implied": 20.25,
+      "signal": -0.48,
+      "team_implied": 20.5,
       "game_total": 42.5,
-      "team_spread": 2,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -8166,8 +8153,8 @@
       "team": "NE",
       "signal": -0.8,
       "team_implied": 19.5,
-      "game_total": 41.25,
-      "team_spread": 2.25,
+      "game_total": 41.5,
+      "team_spread": 2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -8177,10 +8164,10 @@
       "name": "Trevor Etienne",
       "position": "RB",
       "team": "CAR",
-      "signal": -0.56,
-      "team_implied": 20.25,
+      "signal": -0.48,
+      "team_implied": 20.5,
       "game_total": 42.5,
-      "team_spread": 2,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -8190,22 +8177,22 @@
       "name": "Jacory Croskey-Merritt",
       "position": "RB",
       "team": "WAS",
-      "signal": -1.28,
+      "signal": -1.82,
       "team_implied": 18,
       "game_total": 42.5,
       "team_spread": 6.5,
       "props": {
         "combined_yards": null,
-        "receptions": null
+        "receptions": 0.5
       }
     },
     "12534": {
       "name": "Kyle Monangai",
       "position": "RB",
       "team": "CHI",
-      "signal": 1.52,
-      "team_implied": 26.75,
-      "game_total": 49,
+      "signal": 1.44,
+      "team_implied": 26.5,
+      "game_total": 48.5,
       "team_spread": -4.5,
       "props": {
         "combined_yards": null,
@@ -8229,10 +8216,10 @@
       "name": "Jaylin Noel",
       "position": "WR",
       "team": "HOU",
-      "signal": 0.6,
-      "team_implied": 23.88,
-      "game_total": 41.5,
-      "team_spread": -6.25,
+      "signal": 0.52,
+      "team_implied": 23.63,
+      "game_total": 40.75,
+      "team_spread": -6.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -8242,9 +8229,9 @@
       "name": "Brady Cook",
       "position": "QB",
       "team": "MIA",
-      "signal": -0.88,
-      "team_implied": 19.25,
-      "game_total": 42,
+      "signal": -0.92,
+      "team_implied": 19.13,
+      "game_total": 41.75,
       "team_spread": 3.5,
       "props": {
         "combined_yards": null,
@@ -8255,10 +8242,10 @@
       "name": "Arian Smith",
       "position": "WR",
       "team": "NYJ",
-      "signal": -0.08,
-      "team_implied": 21.75,
-      "game_total": 41.25,
-      "team_spread": -2.25,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 41.5,
+      "team_spread": -2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -8296,8 +8283,8 @@
       "team": "NE",
       "signal": -0.8,
       "team_implied": 19.5,
-      "game_total": 41.25,
-      "team_spread": 2.25,
+      "game_total": 41.5,
+      "team_spread": 2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -8307,9 +8294,9 @@
       "name": "Tahj Brooks",
       "position": "RB",
       "team": "CIN",
-      "signal": 2.92,
-      "team_implied": 29.25,
-      "game_total": 51,
+      "signal": 3,
+      "team_implied": 29.5,
+      "game_total": 51.5,
       "team_spread": -7.5,
       "props": {
         "combined_yards": null,
@@ -8348,8 +8335,8 @@
       "team": "NE",
       "signal": -0.8,
       "team_implied": 19.5,
-      "game_total": 41.25,
-      "team_spread": 2.25,
+      "game_total": 41.5,
+      "team_spread": 2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -8385,10 +8372,10 @@
       "name": "Robbie Ouzts",
       "position": "RB",
       "team": "SEA",
-      "signal": 0.64,
-      "team_implied": 22.75,
+      "signal": 0.76,
+      "team_implied": 23,
       "game_total": 40.5,
-      "team_spread": -5,
+      "team_spread": -5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -8398,10 +8385,10 @@
       "name": "Jackson Hawes",
       "position": "TE",
       "team": "BUF",
-      "signal": 0.96,
-      "team_implied": 25,
+      "signal": 1.04,
+      "team_implied": 25.25,
       "game_total": 47.5,
-      "team_spread": -2.5,
+      "team_spread": -3,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -8411,9 +8398,9 @@
       "name": "KeAndre Lambert-Smith",
       "position": "WR",
       "team": "LAC",
-      "signal": 0.24,
-      "team_implied": 22.75,
-      "game_total": 42,
+      "signal": 0.2,
+      "team_implied": 22.63,
+      "game_total": 41.75,
       "team_spread": -3.5,
       "props": {
         "combined_yards": null,
@@ -8424,9 +8411,9 @@
       "name": "Cam Miller",
       "position": "QB",
       "team": "GB",
-      "signal": 0.08,
-      "team_implied": 22.25,
-      "game_total": 49,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 48.5,
       "team_spread": 4.5,
       "props": {
         "combined_yards": null,
@@ -8463,10 +8450,10 @@
       "name": "Graham Mertz",
       "position": "QB",
       "team": "HOU",
-      "signal": 0.6,
-      "team_implied": 23.88,
-      "game_total": 41.5,
-      "team_spread": -6.25,
+      "signal": 0.52,
+      "team_implied": 23.63,
+      "game_total": 40.75,
+      "team_spread": -6.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -8489,10 +8476,10 @@
       "name": "Konata Mumpfield",
       "position": "WR",
       "team": "LAR",
-      "signal": -1.36,
-      "team_implied": 17.75,
+      "signal": -1.44,
+      "team_implied": 17.5,
       "game_total": 40.5,
-      "team_spread": 5,
+      "team_spread": 5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -8515,10 +8502,10 @@
       "name": "Caleb Lohner",
       "position": "TE",
       "team": "DEN",
-      "signal": 0.16,
-      "team_implied": 22.5,
+      "signal": 0.08,
+      "team_implied": 22.25,
       "game_total": 47.5,
-      "team_spread": 2.5,
+      "team_spread": 3,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -8541,9 +8528,9 @@
       "name": "JP Richardson",
       "position": "WR",
       "team": "CHI",
-      "signal": 1.52,
-      "team_implied": 26.75,
-      "game_total": 49,
+      "signal": 1.44,
+      "team_implied": 26.5,
+      "game_total": 48.5,
       "team_spread": -4.5,
       "props": {
         "combined_yards": null,
@@ -8554,10 +8541,10 @@
       "name": "Stephen Gosnell",
       "position": "WR",
       "team": "BUF",
-      "signal": 0.96,
-      "team_implied": 25,
+      "signal": 1.04,
+      "team_implied": 25.25,
       "game_total": 47.5,
-      "team_spread": -2.5,
+      "team_spread": -3,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -8567,9 +8554,9 @@
       "name": "Jordan Moore",
       "position": "WR",
       "team": "CIN",
-      "signal": 2.32,
-      "team_implied": 29.25,
-      "game_total": 51,
+      "signal": 2.4,
+      "team_implied": 29.5,
+      "game_total": 51.5,
       "team_spread": -7.5,
       "props": {
         "combined_yards": null,
@@ -8580,10 +8567,10 @@
       "name": "Keleki Latu",
       "position": "TE",
       "team": "BUF",
-      "signal": 0.96,
-      "team_implied": 25,
+      "signal": 1.04,
+      "team_implied": 25.25,
       "game_total": 47.5,
-      "team_spread": -2.5,
+      "team_spread": -3,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -8593,9 +8580,9 @@
       "name": "DJ Uiagalelei",
       "position": "QB",
       "team": "LAC",
-      "signal": 0.24,
-      "team_implied": 22.75,
-      "game_total": 42,
+      "signal": 0.2,
+      "team_implied": 22.63,
+      "game_total": 41.75,
       "team_spread": -3.5,
       "props": {
         "combined_yards": null,
@@ -8632,9 +8619,9 @@
       "name": "Will Sheppard",
       "position": "WR",
       "team": "MIA",
-      "signal": -0.88,
-      "team_implied": 19.25,
-      "game_total": 42,
+      "signal": -0.92,
+      "team_implied": 19.13,
+      "game_total": 41.75,
       "team_spread": 3.5,
       "props": {
         "combined_yards": null,
@@ -8658,10 +8645,10 @@
       "name": "Ahmani Marshall",
       "position": "RB",
       "team": "CAR",
-      "signal": -0.56,
-      "team_implied": 20.25,
+      "signal": -0.48,
+      "team_implied": 20.5,
       "game_total": 42.5,
-      "team_spread": 2,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -8671,9 +8658,9 @@
       "name": "Luke Grimm",
       "position": "WR",
       "team": "LAC",
-      "signal": 0.24,
-      "team_implied": 22.75,
-      "game_total": 42,
+      "signal": 0.2,
+      "team_implied": 22.63,
+      "game_total": 41.75,
       "team_spread": -3.5,
       "props": {
         "combined_yards": null,
@@ -8697,10 +8684,10 @@
       "name": "Ulysses Bentley IV",
       "position": "RB",
       "team": "CLE",
-      "signal": -0.68,
-      "team_implied": 19.88,
-      "game_total": 42.25,
-      "team_spread": 2.5,
+      "signal": -0.56,
+      "team_implied": 20.25,
+      "game_total": 42,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -8710,9 +8697,9 @@
       "name": "Coleman Owen",
       "position": "WR",
       "team": "GB",
-      "signal": 0.08,
-      "team_implied": 22.25,
-      "game_total": 49,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 48.5,
       "team_spread": 4.5,
       "props": {
         "combined_yards": null,
@@ -8723,10 +8710,10 @@
       "name": "Josh Kelly",
       "position": "WR",
       "team": "HOU",
-      "signal": 0.6,
-      "team_implied": 23.88,
-      "game_total": 41.5,
-      "team_spread": -6.25,
+      "signal": 0.52,
+      "team_implied": 23.63,
+      "game_total": 40.75,
+      "team_spread": -6.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -8736,9 +8723,9 @@
       "name": "Rivaldo Fairweather",
       "position": "TE",
       "team": "CHI",
-      "signal": 1.52,
-      "team_implied": 26.75,
-      "game_total": 49,
+      "signal": 1.44,
+      "team_implied": 26.5,
+      "game_total": 48.5,
       "team_spread": -4.5,
       "props": {
         "combined_yards": null,
@@ -8749,9 +8736,9 @@
       "name": "Theo Wease Jr.",
       "position": "WR",
       "team": "LAC",
-      "signal": 0.24,
-      "team_implied": 22.75,
-      "game_total": 42,
+      "signal": 0.2,
+      "team_implied": 22.63,
+      "game_total": 41.75,
       "team_spread": -3.5,
       "props": {
         "combined_yards": null,
@@ -8775,9 +8762,9 @@
       "name": "AJ Henning",
       "position": "WR",
       "team": "MIA",
-      "signal": -0.88,
-      "team_implied": 19.25,
-      "game_total": 42,
+      "signal": -0.92,
+      "team_implied": 19.13,
+      "game_total": 41.75,
       "team_spread": 3.5,
       "props": {
         "combined_yards": null,
@@ -8788,10 +8775,10 @@
       "name": "Joshua Simon",
       "position": "TE",
       "team": "CAR",
-      "signal": -0.56,
-      "team_implied": 20.25,
+      "signal": -0.48,
+      "team_implied": 20.5,
       "game_total": 42.5,
-      "team_spread": 2,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -8801,9 +8788,9 @@
       "name": "Quincy Skinner Jr.",
       "position": "WR",
       "team": "GB",
-      "signal": 0.08,
-      "team_implied": 22.25,
-      "game_total": 49,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 48.5,
       "team_spread": 4.5,
       "props": {
         "combined_yards": null,
@@ -8818,19 +8805,6 @@
       "team_implied": 21.5,
       "game_total": 49.5,
       "team_spread": 6.5,
-      "props": {
-        "combined_yards": null,
-        "receptions": null
-      }
-    },
-    "12889": {
-      "name": "Beaux Collins",
-      "position": "WR",
-      "team": "ATL",
-      "signal": -0.8,
-      "team_implied": 19.5,
-      "game_total": 42.5,
-      "team_spread": 3.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -8853,9 +8827,9 @@
       "name": "Patrick Herbert",
       "position": "TE",
       "team": "LAC",
-      "signal": 0.24,
-      "team_implied": 22.75,
-      "game_total": 42,
+      "signal": 0.2,
+      "team_implied": 22.63,
+      "game_total": 41.75,
       "team_spread": -3.5,
       "props": {
         "combined_yards": null,
@@ -8866,10 +8840,10 @@
       "name": "Quentin Skinner",
       "position": "WR",
       "team": "PHI",
-      "signal": -1.4,
-      "team_implied": 17.63,
-      "game_total": 41.5,
-      "team_spread": 6.25,
+      "signal": -1.56,
+      "team_implied": 17.13,
+      "game_total": 40.75,
+      "team_spread": 6.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -8881,8 +8855,8 @@
       "team": "NE",
       "signal": -0.8,
       "team_implied": 19.5,
-      "game_total": 41.25,
-      "team_spread": 2.25,
+      "game_total": 41.5,
+      "team_spread": 2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -8892,10 +8866,10 @@
       "name": "Jamaal Pritchett",
       "position": "WR",
       "team": "NYJ",
-      "signal": -0.08,
-      "team_implied": 21.75,
-      "game_total": 41.25,
-      "team_spread": -2.25,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 41.5,
+      "team_spread": -2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -8905,9 +8879,9 @@
       "name": "Amar Johnson",
       "position": "RB",
       "team": "LAC",
-      "signal": 0.52,
-      "team_implied": 22.75,
-      "game_total": 42,
+      "signal": 0.48,
+      "team_implied": 22.63,
+      "game_total": 41.75,
       "team_spread": -3.5,
       "props": {
         "combined_yards": null,
@@ -8918,9 +8892,9 @@
       "name": "Caden Prieskorn",
       "position": "TE",
       "team": "CIN",
-      "signal": 2.32,
-      "team_implied": 29.25,
-      "game_total": 51,
+      "signal": 2.4,
+      "team_implied": 29.5,
+      "game_total": 51.5,
       "team_spread": -7.5,
       "props": {
         "combined_yards": null,
@@ -8944,10 +8918,10 @@
       "name": "Anthony Tyus III",
       "position": "RB",
       "team": "CAR",
-      "signal": -0.56,
-      "team_implied": 20.25,
+      "signal": -0.48,
+      "team_implied": 20.5,
       "game_total": 42.5,
-      "team_spread": 2,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -8972,8 +8946,8 @@
       "team": "NE",
       "signal": -0.8,
       "team_implied": 19.5,
-      "game_total": 41.25,
-      "team_spread": 2.25,
+      "game_total": 41.5,
+      "team_spread": 2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -9009,10 +8983,10 @@
       "name": "Jordan Waters",
       "position": "RB",
       "team": "LAR",
-      "signal": -1.36,
-      "team_implied": 17.75,
+      "signal": -1.44,
+      "team_implied": 17.5,
       "game_total": 40.5,
-      "team_spread": 5,
+      "team_spread": 5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -9022,10 +8996,10 @@
       "name": "Brennan Presley",
       "position": "WR",
       "team": "LAR",
-      "signal": -1.36,
-      "team_implied": 17.75,
+      "signal": -1.44,
+      "team_implied": 17.5,
       "game_total": 40.5,
-      "team_spread": 5,
+      "team_spread": 5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -9035,9 +9009,9 @@
       "name": "Mark Redman",
       "position": "TE",
       "team": "GB",
-      "signal": 0.08,
-      "team_implied": 22.25,
-      "game_total": 49,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 48.5,
       "team_spread": 4.5,
       "props": {
         "combined_yards": null,
@@ -9061,10 +9035,10 @@
       "name": "Tyrone Broden",
       "position": "WR",
       "team": "SEA",
-      "signal": 0.24,
-      "team_implied": 22.75,
+      "signal": 0.32,
+      "team_implied": 23,
       "game_total": 40.5,
-      "team_spread": -5,
+      "team_spread": -5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -9074,10 +9048,10 @@
       "name": "Xavier Guillory",
       "position": "WR",
       "team": "CLE",
-      "signal": -0.68,
-      "team_implied": 19.88,
-      "game_total": 42.25,
-      "team_spread": 2.5,
+      "signal": -0.56,
+      "team_implied": 20.25,
+      "game_total": 42,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -9087,10 +9061,10 @@
       "name": "Jacardia Wright",
       "position": "RB",
       "team": "SEA",
-      "signal": 0.64,
-      "team_implied": 22.75,
+      "signal": 0.76,
+      "team_implied": 23,
       "game_total": 40.5,
-      "team_spread": -5,
+      "team_spread": -5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -9100,9 +9074,9 @@
       "name": "Isaiah Neyor",
       "position": "WR",
       "team": "GB",
-      "signal": 0.08,
-      "team_implied": 22.25,
-      "game_total": 49,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 48.5,
       "team_spread": 4.5,
       "props": {
         "combined_yards": null,
@@ -9126,9 +9100,9 @@
       "name": "Jahdae Walker",
       "position": "WR",
       "team": "CHI",
-      "signal": 1.52,
-      "team_implied": 26.75,
-      "game_total": 49,
+      "signal": 1.44,
+      "team_implied": 26.5,
+      "game_total": 48.5,
       "team_spread": -4.5,
       "props": {
         "combined_yards": null,
@@ -9139,10 +9113,10 @@
       "name": "Gage Larvadain",
       "position": "WR",
       "team": "BAL",
-      "signal": 0.12,
-      "team_implied": 22.38,
-      "game_total": 42.25,
-      "team_spread": -2.5,
+      "signal": -0.08,
+      "team_implied": 21.75,
+      "game_total": 42,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -9152,10 +9126,10 @@
       "name": "Zach Horton",
       "position": "TE",
       "team": "LAR",
-      "signal": -1.36,
-      "team_implied": 17.75,
+      "signal": -1.44,
+      "team_implied": 17.5,
       "game_total": 40.5,
-      "team_spread": 5,
+      "team_spread": 5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -9165,9 +9139,9 @@
       "name": "Tre Watson",
       "position": "TE",
       "team": "MIA",
-      "signal": -0.88,
-      "team_implied": 19.25,
-      "game_total": 42,
+      "signal": -0.92,
+      "team_implied": 19.13,
+      "game_total": 41.75,
       "team_spread": 3.5,
       "props": {
         "combined_yards": null,
@@ -9204,23 +9178,23 @@
       "name": "Darius Cooper",
       "position": "WR",
       "team": "PHI",
-      "signal": -1.76,
-      "team_implied": 17.63,
-      "game_total": 41.5,
-      "team_spread": 6.25,
+      "signal": -1.56,
+      "team_implied": 17.13,
+      "game_total": 40.75,
+      "team_spread": 6.5,
       "props": {
         "combined_yards": null,
-        "receptions": 1.5
+        "receptions": null
       }
     },
     "13151": {
       "name": "Nick Kallerup",
       "position": "TE",
       "team": "SEA",
-      "signal": 0.24,
-      "team_implied": 22.75,
+      "signal": 0.32,
+      "team_implied": 23,
       "game_total": 40.5,
-      "team_spread": -5,
+      "team_spread": -5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -9243,10 +9217,10 @@
       "name": "Ja'seem Reed",
       "position": "WR",
       "team": "CAR",
-      "signal": -0.56,
-      "team_implied": 20.25,
+      "signal": -0.48,
+      "team_implied": 20.5,
       "game_total": 42.5,
-      "team_spread": 2,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -9256,10 +9230,10 @@
       "name": "Montorie Foster Jr.",
       "position": "WR",
       "team": "SEA",
-      "signal": 0.24,
-      "team_implied": 22.75,
+      "signal": 0.32,
+      "team_implied": 23,
       "game_total": 40.5,
-      "team_spread": -5,
+      "team_spread": -5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -9269,10 +9243,10 @@
       "name": "Max Hurleman",
       "position": "WR",
       "team": "PIT",
-      "signal": 0.08,
-      "team_implied": 22.25,
+      "signal": 0,
+      "team_implied": 22,
       "game_total": 42.5,
-      "team_spread": -2,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -9295,9 +9269,9 @@
       "name": "Drake Dabney",
       "position": "TE",
       "team": "GB",
-      "signal": 0.08,
-      "team_implied": 22.25,
-      "game_total": 49,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 48.5,
       "team_spread": 4.5,
       "props": {
         "combined_yards": null,
@@ -9321,9 +9295,9 @@
       "name": "Dohnte Meyers",
       "position": "WR",
       "team": "CIN",
-      "signal": 2.32,
-      "team_implied": 29.25,
-      "game_total": 51,
+      "signal": 2.4,
+      "team_implied": 29.5,
+      "game_total": 51.5,
       "team_spread": -7.5,
       "props": {
         "combined_yards": null,
@@ -9334,10 +9308,10 @@
       "name": "Elijah Sarratt",
       "position": "WR",
       "team": "BAL",
-      "signal": 0.12,
-      "team_implied": 22.38,
-      "game_total": 42.25,
-      "team_spread": -2.5,
+      "signal": -0.08,
+      "team_implied": 21.75,
+      "game_total": 42,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -9360,10 +9334,10 @@
       "name": "CJ Daniels",
       "position": "WR",
       "team": "LAR",
-      "signal": -1.36,
-      "team_implied": 17.75,
+      "signal": -1.44,
+      "team_implied": 17.5,
       "game_total": 40.5,
-      "team_spread": 5,
+      "team_spread": 5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -9386,36 +9360,36 @@
       "name": "Josh Cuevas",
       "position": "TE",
       "team": "BAL",
-      "signal": 0.12,
-      "team_implied": 22.38,
-      "game_total": 42.25,
-      "team_spread": -2.5,
+      "signal": -0.44,
+      "team_implied": 21.75,
+      "game_total": 42,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
-        "receptions": null
+        "receptions": 1.5
       }
     },
     "13274": {
       "name": "Germie Bernard",
       "position": "WR",
       "team": "PIT",
-      "signal": 0.08,
-      "team_implied": 22.25,
+      "signal": -0.18,
+      "team_implied": 22,
       "game_total": 42.5,
-      "team_spread": -2,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
-        "receptions": null
+        "receptions": 2.5
       }
     },
     "13275": {
       "name": "Ty Simpson",
       "position": "QB",
       "team": "LAR",
-      "signal": -1.36,
-      "team_implied": 17.75,
+      "signal": -1.44,
+      "team_implied": 17.5,
       "game_total": 40.5,
-      "team_spread": 5,
+      "team_spread": 5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -9425,10 +9399,10 @@
       "name": "Omar Cooper Jr.",
       "position": "WR",
       "team": "NYJ",
-      "signal": -0.08,
-      "team_implied": 21.75,
-      "game_total": 41.25,
-      "team_spread": -2.25,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 41.5,
+      "team_spread": -2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -9451,10 +9425,10 @@
       "name": "Max Klare",
       "position": "TE",
       "team": "LAR",
-      "signal": -1.36,
-      "team_implied": 17.75,
+      "signal": -1.44,
+      "team_implied": 17.5,
       "game_total": 40.5,
-      "team_spread": 5,
+      "team_spread": 5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -9490,9 +9464,9 @@
       "name": "Jack Endries",
       "position": "TE",
       "team": "CIN",
-      "signal": 2.32,
-      "team_implied": 29.25,
-      "game_total": 51,
+      "signal": 2.4,
+      "team_implied": 29.5,
+      "game_total": 51.5,
       "team_spread": -7.5,
       "props": {
         "combined_yards": null,
@@ -9516,10 +9490,10 @@
       "name": "Jadarian Price",
       "position": "RB",
       "team": "SEA",
-      "signal": 0.64,
-      "team_implied": 22.75,
+      "signal": 0.76,
+      "team_implied": 23,
       "game_total": 40.5,
-      "team_spread": -5,
+      "team_spread": -5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -9555,10 +9529,10 @@
       "name": "Drew Allar",
       "position": "QB",
       "team": "PIT",
-      "signal": 0.08,
-      "team_implied": 22.25,
+      "signal": 0,
+      "team_implied": 22,
       "game_total": 42.5,
-      "team_spread": -2,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -9568,10 +9542,10 @@
       "name": "Lake McRee",
       "position": "TE",
       "team": "PIT",
-      "signal": 0.08,
-      "team_implied": 22.25,
+      "signal": 0,
+      "team_implied": 22,
       "game_total": 42.5,
-      "team_spread": -2,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -9581,23 +9555,23 @@
       "name": "Ja'Kobi Lane",
       "position": "WR",
       "team": "BAL",
-      "signal": 0.12,
-      "team_implied": 22.38,
-      "game_total": 42.25,
-      "team_spread": -2.5,
+      "signal": -0.44,
+      "team_implied": 21.75,
+      "game_total": 42,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
-        "receptions": null
+        "receptions": 1.5
       }
     },
     "13294": {
       "name": "Makai Lemon",
       "position": "WR",
       "team": "PHI",
-      "signal": -1.4,
-      "team_implied": 17.63,
-      "game_total": 41.5,
-      "team_spread": 6.25,
+      "signal": -1.56,
+      "team_implied": 17.13,
+      "game_total": 40.75,
+      "team_spread": 6.5,
       "props": {
         "combined_yards": null,
         "receptions": 3.5
@@ -9609,8 +9583,8 @@
       "team": "NE",
       "signal": -0.8,
       "team_implied": 19.5,
-      "game_total": 41.25,
-      "team_spread": 2.25,
+      "game_total": 41.5,
+      "team_spread": 2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -9620,9 +9594,9 @@
       "name": "Caleb Douglas",
       "position": "WR",
       "team": "MIA",
-      "signal": -0.88,
-      "team_implied": 19.25,
-      "game_total": 42,
+      "signal": -0.92,
+      "team_implied": 19.13,
+      "game_total": 41.75,
       "team_spread": 3.5,
       "props": {
         "combined_yards": null,
@@ -9646,10 +9620,10 @@
       "name": "KC Concepcion Jr.",
       "position": "WR",
       "team": "CLE",
-      "signal": -0.68,
-      "team_implied": 19.88,
-      "game_total": 42.25,
-      "team_spread": 2.5,
+      "signal": -0.56,
+      "team_implied": 20.25,
+      "game_total": 42,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -9678,17 +9652,17 @@
       "team_spread": 6.5,
       "props": {
         "combined_yards": null,
-        "receptions": null
+        "receptions": 3.5
       }
     },
     "13302": {
       "name": "Adam Randall",
       "position": "RB",
       "team": "BAL",
-      "signal": 0.32,
-      "team_implied": 22.38,
-      "game_total": 42.25,
-      "team_spread": -2.5,
+      "signal": 0.04,
+      "team_implied": 21.75,
+      "game_total": 42,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -9698,10 +9672,10 @@
       "name": "Cade Klubnik",
       "position": "QB",
       "team": "NYJ",
-      "signal": -0.08,
-      "team_implied": 21.75,
-      "game_total": 41.25,
-      "team_spread": -2.25,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 41.5,
+      "team_spread": -2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -9724,10 +9698,10 @@
       "name": "Taylen Green",
       "position": "QB",
       "team": "CLE",
-      "signal": -0.68,
-      "team_implied": 19.88,
-      "game_total": 42.25,
-      "team_spread": 2.5,
+      "signal": -0.56,
+      "team_implied": 20.25,
+      "game_total": 42,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -9737,10 +9711,10 @@
       "name": "Marlin Klein",
       "position": "TE",
       "team": "HOU",
-      "signal": 0.6,
-      "team_implied": 23.88,
-      "game_total": 41.5,
-      "team_spread": -6.25,
+      "signal": 0.52,
+      "team_implied": 23.63,
+      "game_total": 40.75,
+      "team_spread": -6.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -9763,9 +9737,9 @@
       "name": "Chris Bell",
       "position": "WR",
       "team": "MIA",
-      "signal": -0.88,
-      "team_implied": 19.25,
-      "game_total": 42,
+      "signal": -0.92,
+      "team_implied": 19.13,
+      "game_total": 41.75,
       "team_spread": 3.5,
       "props": {
         "combined_yards": null,
@@ -9789,10 +9763,10 @@
       "name": "Emmanuel Henderson Jr.",
       "position": "WR",
       "team": "SEA",
-      "signal": 0.24,
-      "team_implied": 22.75,
+      "signal": 0.32,
+      "team_implied": 23,
       "game_total": 40.5,
-      "team_spread": -5,
+      "team_spread": -5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -9815,10 +9789,10 @@
       "name": "Dean Connors",
       "position": "RB",
       "team": "LAR",
-      "signal": -1.36,
-      "team_implied": 17.75,
+      "signal": -1.44,
+      "team_implied": 17.5,
       "game_total": 40.5,
-      "team_spread": 5,
+      "team_spread": 5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -9854,9 +9828,9 @@
       "name": "Noah Thomas",
       "position": "WR",
       "team": "CIN",
-      "signal": 2.32,
-      "team_implied": 29.25,
-      "game_total": 51,
+      "signal": 2.4,
+      "team_implied": 29.5,
+      "game_total": 51.5,
       "team_spread": -7.5,
       "props": {
         "combined_yards": null,
@@ -9880,23 +9854,23 @@
       "name": "Zachariah Branch",
       "position": "WR",
       "team": "ATL",
-      "signal": -0.8,
+      "signal": -0.98,
       "team_implied": 19.5,
       "game_total": 42.5,
       "team_spread": 3.5,
       "props": {
         "combined_yards": null,
-        "receptions": null
+        "receptions": 2.5
       }
     },
     "13321": {
       "name": "Dan Villari",
       "position": "TE",
       "team": "LAR",
-      "signal": -1.36,
-      "team_implied": 17.75,
+      "signal": -1.44,
+      "team_implied": 17.5,
       "game_total": 40.5,
-      "team_spread": 5,
+      "team_spread": 5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -9906,9 +9880,9 @@
       "name": "Sam Roush",
       "position": "TE",
       "team": "CHI",
-      "signal": 1.34,
-      "team_implied": 26.75,
-      "game_total": 49,
+      "signal": 1.26,
+      "team_implied": 26.5,
+      "game_total": 48.5,
       "team_spread": -4.5,
       "props": {
         "combined_yards": null,
@@ -9919,10 +9893,10 @@
       "name": "Matt Hibner",
       "position": "TE",
       "team": "BAL",
-      "signal": 0.12,
-      "team_implied": 22.38,
-      "game_total": 42.25,
-      "team_spread": -2.5,
+      "signal": -0.08,
+      "team_implied": 21.75,
+      "game_total": 42,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -9958,10 +9932,10 @@
       "name": "Kenyon Sadiq",
       "position": "TE",
       "team": "NYJ",
-      "signal": -0.08,
-      "team_implied": 21.75,
-      "game_total": 41.25,
-      "team_spread": -2.25,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 41.5,
+      "team_spread": -2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -9971,9 +9945,9 @@
       "name": "Deion Burks",
       "position": "WR",
       "team": "IND",
-      "signal": -0.08,
-      "team_implied": 21.75,
-      "game_total": 51,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 51.5,
       "team_spread": 7.5,
       "props": {
         "combined_yards": null,
@@ -9984,10 +9958,10 @@
       "name": "Cole Payton",
       "position": "QB",
       "team": "PHI",
-      "signal": -1.4,
-      "team_implied": 17.63,
-      "game_total": 41.5,
-      "team_spread": 6.25,
+      "signal": -1.56,
+      "team_implied": 17.13,
+      "game_total": 40.75,
+      "team_spread": 6.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -9997,10 +9971,10 @@
       "name": "Dane Key",
       "position": "WR",
       "team": "DEN",
-      "signal": 0.16,
-      "team_implied": 22.5,
+      "signal": 0.08,
+      "team_implied": 22.25,
       "game_total": 47.5,
-      "team_spread": 2.5,
+      "team_spread": 3,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -10023,9 +9997,9 @@
       "name": "Kevin Coleman Jr.",
       "position": "WR",
       "team": "MIA",
-      "signal": -0.88,
-      "team_implied": 19.25,
-      "game_total": 42,
+      "signal": -0.92,
+      "team_implied": 19.13,
+      "game_total": 41.75,
       "team_spread": 3.5,
       "props": {
         "combined_yards": null,
@@ -10036,9 +10010,9 @@
       "name": "Davon Booth",
       "position": "RB",
       "team": "IND",
-      "signal": -0.08,
-      "team_implied": 21.75,
-      "game_total": 51,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 51.5,
       "team_spread": 7.5,
       "props": {
         "combined_yards": null,
@@ -10075,10 +10049,10 @@
       "name": "Jonah Coleman",
       "position": "RB",
       "team": "DEN",
-      "signal": 0.16,
-      "team_implied": 22.5,
+      "signal": 0.08,
+      "team_implied": 22.25,
       "game_total": 47.5,
-      "team_spread": 2.5,
+      "team_spread": 3,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -10088,10 +10062,10 @@
       "name": "Denzel Boston",
       "position": "WR",
       "team": "CLE",
-      "signal": -0.68,
-      "team_implied": 19.88,
-      "game_total": 42.25,
-      "team_spread": 2.5,
+      "signal": -0.56,
+      "team_implied": 20.25,
+      "game_total": 42,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -10127,23 +10101,23 @@
       "name": "Eli Stowers",
       "position": "TE",
       "team": "PHI",
-      "signal": -1.4,
-      "team_implied": 17.63,
-      "game_total": 41.5,
-      "team_spread": 6.25,
+      "signal": -1.92,
+      "team_implied": 17.13,
+      "game_total": 40.75,
+      "team_spread": 6.5,
       "props": {
         "combined_yards": null,
-        "receptions": null
+        "receptions": 1.5
       }
     },
     "13350": {
       "name": "Joe Fagnano",
       "position": "QB",
       "team": "BAL",
-      "signal": 0.12,
-      "team_implied": 22.38,
-      "game_total": 42.25,
-      "team_spread": -2.5,
+      "signal": -0.08,
+      "team_implied": 21.75,
+      "game_total": 42,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -10153,10 +10127,10 @@
       "name": "Chris Brazzell II",
       "position": "WR",
       "team": "CAR",
-      "signal": -0.56,
-      "team_implied": 20.25,
+      "signal": -0.48,
+      "team_implied": 20.5,
       "game_total": 42.5,
-      "team_spread": 2,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -10181,8 +10155,8 @@
       "team": "NE",
       "signal": -0.8,
       "team_implied": 19.5,
-      "game_total": 41.25,
-      "team_spread": 2.25,
+      "game_total": 41.5,
+      "team_spread": 2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -10192,9 +10166,9 @@
       "name": "Brenen Thompson",
       "position": "WR",
       "team": "LAC",
-      "signal": 0.24,
-      "team_implied": 22.75,
-      "game_total": 42,
+      "signal": 0.2,
+      "team_implied": 22.63,
+      "game_total": 41.75,
       "team_spread": -3.5,
       "props": {
         "combined_yards": null,
@@ -10231,9 +10205,9 @@
       "name": "Justin Joly",
       "position": "TE",
       "team": "MIA",
-      "signal": -0.88,
-      "team_implied": 19.25,
-      "game_total": 42,
+      "signal": -0.92,
+      "team_implied": 19.13,
+      "game_total": 41.75,
       "team_spread": 3.5,
       "props": {
         "combined_yards": null,
@@ -10257,10 +10231,10 @@
       "name": "Skyler Bell",
       "position": "WR",
       "team": "BUF",
-      "signal": 0.96,
-      "team_implied": 25,
+      "signal": 1.04,
+      "team_implied": 25.25,
       "game_total": 47.5,
-      "team_spread": -2.5,
+      "team_spread": -3,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -10296,9 +10270,9 @@
       "name": "Kaytron Allen",
       "position": "RB",
       "team": "MIA",
-      "signal": -0.88,
-      "team_implied": 19.25,
-      "game_total": 42,
+      "signal": -0.92,
+      "team_implied": 19.13,
+      "game_total": 41.75,
       "team_spread": 3.5,
       "props": {
         "combined_yards": null,
@@ -10309,9 +10283,9 @@
       "name": "Carson Towt",
       "position": "TE",
       "team": "IND",
-      "signal": -0.08,
-      "team_implied": 21.75,
-      "game_total": 51,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 51.5,
       "team_spread": 7.5,
       "props": {
         "combined_yards": null,
@@ -10335,9 +10309,9 @@
       "name": "Zavion Thomas",
       "position": "WR",
       "team": "CHI",
-      "signal": 1.16,
-      "team_implied": 26.75,
-      "game_total": 49,
+      "signal": 1.08,
+      "team_implied": 26.5,
+      "game_total": 48.5,
       "team_spread": -4.5,
       "props": {
         "combined_yards": null,
@@ -10387,10 +10361,10 @@
       "name": "Haynes King",
       "position": "QB",
       "team": "CAR",
-      "signal": -0.56,
-      "team_implied": 20.25,
+      "signal": -0.48,
+      "team_implied": 20.5,
       "game_total": 42.5,
-      "team_spread": 2,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -10467,8 +10441,8 @@
       "team": "NE",
       "signal": -0.8,
       "team_implied": 19.5,
-      "game_total": 41.25,
-      "team_spread": 2.25,
+      "game_total": 41.5,
+      "team_spread": 2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -10491,10 +10465,10 @@
       "name": "Eli Heidenreich",
       "position": "RB",
       "team": "PIT",
-      "signal": 0.24,
-      "team_implied": 22.25,
+      "signal": 0.12,
+      "team_implied": 22,
       "game_total": 42.5,
-      "team_spread": -2,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -10504,9 +10478,9 @@
       "name": "Seth McGowan",
       "position": "RB",
       "team": "IND",
-      "signal": -0.08,
-      "team_implied": 21.75,
-      "game_total": 51,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 51.5,
       "team_spread": 7.5,
       "props": {
         "combined_yards": null,
@@ -10543,9 +10517,9 @@
       "name": "Seydou Traore",
       "position": "TE",
       "team": "MIA",
-      "signal": -0.88,
-      "team_implied": 19.25,
-      "game_total": 42,
+      "signal": -0.92,
+      "team_implied": 19.13,
+      "game_total": 41.75,
       "team_spread": 3.5,
       "props": {
         "combined_yards": null,
@@ -10582,10 +10556,10 @@
       "name": "Riley Nowakowski",
       "position": "RB",
       "team": "PIT",
-      "signal": 0.24,
-      "team_implied": 22.25,
+      "signal": 0.12,
+      "team_implied": 22,
       "game_total": 42.5,
-      "team_spread": -2,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -10595,9 +10569,9 @@
       "name": "Will Kacmarek",
       "position": "TE",
       "team": "MIA",
-      "signal": -0.88,
-      "team_implied": 19.25,
-      "game_total": 42,
+      "signal": -0.92,
+      "team_implied": 19.13,
+      "game_total": 41.75,
       "team_spread": 3.5,
       "props": {
         "combined_yards": null,
@@ -10608,10 +10582,10 @@
       "name": "Joe Royer",
       "position": "TE",
       "team": "CLE",
-      "signal": -0.68,
-      "team_implied": 19.88,
-      "game_total": 42.25,
-      "team_spread": 2.5,
+      "signal": -0.56,
+      "team_implied": 20.25,
+      "game_total": 42,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -10621,9 +10595,9 @@
       "name": "Kentrel Bullock",
       "position": "RB",
       "team": "CIN",
-      "signal": 2.92,
-      "team_implied": 29.25,
-      "game_total": 51,
+      "signal": 3,
+      "team_implied": 29.5,
+      "game_total": 51.5,
       "team_spread": -7.5,
       "props": {
         "combined_yards": null,
@@ -10634,10 +10608,10 @@
       "name": "Noah Whittington",
       "position": "RB",
       "team": "HOU",
-      "signal": 1.1,
-      "team_implied": 23.88,
-      "game_total": 41.5,
-      "team_spread": -6.25,
+      "signal": 1.04,
+      "team_implied": 23.63,
+      "game_total": 40.75,
+      "team_spread": -6.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -10647,10 +10621,10 @@
       "name": "DeaMonte Trayanum",
       "position": "RB",
       "team": "NYJ",
-      "signal": 0.1,
-      "team_implied": 21.75,
-      "game_total": 41.25,
-      "team_spread": -2.25,
+      "signal": 0.2,
+      "team_implied": 22,
+      "game_total": 41.5,
+      "team_spread": -2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -10660,9 +10634,9 @@
       "name": "Colbie Young",
       "position": "WR",
       "team": "CIN",
-      "signal": 2.32,
-      "team_implied": 29.25,
-      "game_total": 51,
+      "signal": 2.4,
+      "team_implied": 29.5,
+      "game_total": 51.5,
       "team_spread": -7.5,
       "props": {
         "combined_yards": null,
@@ -10673,10 +10647,10 @@
       "name": "Kaden Wetjen",
       "position": "WR",
       "team": "PIT",
-      "signal": 0.08,
-      "team_implied": 22.25,
+      "signal": 0,
+      "team_implied": 22,
       "game_total": 42.5,
-      "team_spread": -2,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -10712,10 +10686,10 @@
       "name": "Lewis Bond",
       "position": "WR",
       "team": "HOU",
-      "signal": 0.6,
-      "team_implied": 23.88,
-      "game_total": 41.5,
-      "team_spread": -6.25,
+      "signal": 0.52,
+      "team_implied": 23.63,
+      "game_total": 40.75,
+      "team_spread": -6.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -10751,10 +10725,10 @@
       "name": "Dallen Bentley",
       "position": "TE",
       "team": "DEN",
-      "signal": 0.16,
-      "team_implied": 22.5,
+      "signal": 0.08,
+      "team_implied": 22.25,
       "game_total": 47.5,
-      "team_spread": 2.5,
+      "team_spread": 3,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -10764,10 +10738,10 @@
       "name": "Carsen Ryan",
       "position": "TE",
       "team": "CLE",
-      "signal": -0.68,
-      "team_implied": 19.88,
-      "game_total": 42.25,
-      "team_spread": 2.5,
+      "signal": -0.56,
+      "team_implied": 20.25,
+      "game_total": 42,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -10790,10 +10764,10 @@
       "name": "Matthew Caldwell",
       "position": "QB",
       "team": "LAR",
-      "signal": -1.36,
-      "team_implied": 17.75,
+      "signal": -1.44,
+      "team_implied": 17.5,
       "game_total": 40.5,
-      "team_spread": 5,
+      "team_spread": 5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -10829,9 +10803,9 @@
       "name": "Gregory Desrosiers",
       "position": "RB",
       "team": "LAC",
-      "signal": 0.52,
-      "team_implied": 22.75,
-      "game_total": 42,
+      "signal": 0.48,
+      "team_implied": 22.63,
+      "game_total": 41.75,
       "team_spread": -3.5,
       "props": {
         "combined_yards": null,
@@ -10842,10 +10816,10 @@
       "name": "Dillon Bell",
       "position": "WR",
       "team": "CLE",
-      "signal": -0.68,
-      "team_implied": 19.88,
-      "game_total": 42.25,
-      "team_spread": 2.5,
+      "signal": -0.56,
+      "team_implied": 20.25,
+      "game_total": 42,
+      "team_spread": 1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -10881,9 +10855,9 @@
       "name": "Brady Boyd",
       "position": "WR",
       "team": "MIA",
-      "signal": -0.88,
-      "team_implied": 19.25,
-      "game_total": 42,
+      "signal": -0.92,
+      "team_implied": 19.13,
+      "game_total": 41.75,
       "team_spread": 3.5,
       "props": {
         "combined_yards": null,
@@ -10933,10 +10907,10 @@
       "name": "Ja'Mori Maclin",
       "position": "WR",
       "team": "BUF",
-      "signal": 0.96,
-      "team_implied": 25,
+      "signal": 1.04,
+      "team_implied": 25.25,
       "game_total": 47.5,
-      "team_spread": -2.5,
+      "team_spread": -3,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -10946,10 +10920,10 @@
       "name": "Ty Pezza",
       "position": "TE",
       "team": "BAL",
-      "signal": 0.12,
-      "team_implied": 22.38,
-      "game_total": 42.25,
-      "team_spread": -2.5,
+      "signal": -0.08,
+      "team_implied": 21.75,
+      "game_total": 42,
+      "team_spread": -1.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -10959,9 +10933,9 @@
       "name": "Hayden Large",
       "position": "TE",
       "team": "CHI",
-      "signal": 1.52,
-      "team_implied": 26.75,
-      "game_total": 49,
+      "signal": 1.44,
+      "team_implied": 26.5,
+      "game_total": 48.5,
       "team_spread": -4.5,
       "props": {
         "combined_yards": null,
@@ -10985,10 +10959,10 @@
       "name": "Joseph Manjack IV",
       "position": "WR",
       "team": "NYJ",
-      "signal": -0.08,
-      "team_implied": 21.75,
-      "game_total": 41.25,
-      "team_spread": -2.25,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 41.5,
+      "team_spread": -2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -11024,9 +10998,9 @@
       "name": "J. Michael Sturdivant",
       "position": "WR",
       "team": "GB",
-      "signal": 0.08,
-      "team_implied": 22.25,
-      "game_total": 49,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 48.5,
       "team_spread": 4.5,
       "props": {
         "combined_yards": null,
@@ -11037,10 +11011,10 @@
       "name": "Al-Jay Henderson",
       "position": "RB",
       "team": "NYJ",
-      "signal": 0.1,
-      "team_implied": 21.75,
-      "game_total": 41.25,
-      "team_spread": -2.25,
+      "signal": 0.2,
+      "team_implied": 22,
+      "game_total": 41.5,
+      "team_spread": -2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -11050,10 +11024,10 @@
       "name": "Malik McClain",
       "position": "WR",
       "team": "NYJ",
-      "signal": -0.08,
-      "team_implied": 21.75,
-      "game_total": 41.25,
-      "team_spread": -2.25,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 41.5,
+      "team_spread": -2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -11063,9 +11037,9 @@
       "name": "Tanner Arkin",
       "position": "TE",
       "team": "GB",
-      "signal": 0.08,
-      "team_implied": 22.25,
-      "game_total": 49,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 48.5,
       "team_spread": 4.5,
       "props": {
         "combined_yards": null,
@@ -11078,8 +11052,8 @@
       "team": "NE",
       "signal": -0.8,
       "team_implied": 19.5,
-      "game_total": 41.25,
-      "team_spread": 2.25,
+      "game_total": 41.5,
+      "team_spread": 2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -11089,10 +11063,10 @@
       "name": "Daniel Sobkowicz",
       "position": "WR",
       "team": "HOU",
-      "signal": 0.6,
-      "team_implied": 23.88,
-      "game_total": 41.5,
-      "team_spread": -6.25,
+      "signal": 0.52,
+      "team_implied": 23.63,
+      "game_total": 40.75,
+      "team_spread": -6.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -11115,9 +11089,9 @@
       "name": "Jameson Geers",
       "position": "TE",
       "team": "MIA",
-      "signal": -0.88,
-      "team_implied": 19.25,
-      "game_total": 42,
+      "signal": -0.92,
+      "team_implied": 19.13,
+      "game_total": 41.75,
       "team_spread": 3.5,
       "props": {
         "combined_yards": null,
@@ -11141,10 +11115,10 @@
       "name": "Jacob De Jesus",
       "position": "WR",
       "team": "SEA",
-      "signal": 0.24,
-      "team_implied": 22.75,
+      "signal": 0.32,
+      "team_implied": 23,
       "game_total": 40.5,
-      "team_spread": -5,
+      "team_spread": -5.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -11180,10 +11154,10 @@
       "name": "Joshua Pitsenberger",
       "position": "RB",
       "team": "HOU",
-      "signal": 1.1,
-      "team_implied": 23.88,
-      "game_total": 41.5,
-      "team_spread": -6.25,
+      "signal": 1.04,
+      "team_implied": 23.63,
+      "game_total": 40.75,
+      "team_spread": -6.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -11206,9 +11180,9 @@
       "name": "Kenny Fletcher Jr.",
       "position": "TE",
       "team": "GB",
-      "signal": 0.08,
-      "team_implied": 22.25,
-      "game_total": 49,
+      "signal": 0,
+      "team_implied": 22,
+      "game_total": 48.5,
       "team_spread": 4.5,
       "props": {
         "combined_yards": null,
@@ -11234,8 +11208,8 @@
       "team": "NE",
       "signal": -0.8,
       "team_implied": 19.5,
-      "game_total": 41.25,
-      "team_spread": 2.25,
+      "game_total": 41.5,
+      "team_spread": 2.5,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -11245,10 +11219,10 @@
       "name": "Kolbe Katsis",
       "position": "WR",
       "team": "DEN",
-      "signal": 0.16,
-      "team_implied": 22.5,
+      "signal": 0.08,
+      "team_implied": 22.25,
       "game_total": 47.5,
-      "team_spread": 2.5,
+      "team_spread": 3,
       "props": {
         "combined_yards": null,
         "receptions": null
@@ -11271,9 +11245,9 @@
       "name": "DJ Herman",
       "position": "RB",
       "team": "MIA",
-      "signal": -0.88,
-      "team_implied": 19.25,
-      "game_total": 42,
+      "signal": -0.92,
+      "team_implied": 19.13,
+      "game_total": 41.75,
       "team_spread": 3.5,
       "props": {
         "combined_yards": null,
